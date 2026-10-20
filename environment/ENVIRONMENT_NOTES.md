@@ -1,0 +1,3 @@
+# Environment
+
+Observed packaging and certified actionability versions are in runtime_versions.json. original_runtime.txt records both the historical Python 3.10.20 fit runtime and Python 3.12.14 preparation runtime (pandas 3.0.1 / numpy 2.3.5). These must not be collapsed into one guessed environment. Windows, GPU/CUDA details and thread controls are recorded there. requirements-lock.txt locks direct installed dependencies, not all transitive packages or a binary environment image. requirements-minimal.txt is for rendering; neither is claimed to prove clean-room full scientific replication. NumPy PCG64 and the frozen source seeds are unchanged. No dependency source is vendored.

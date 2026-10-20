@@ -1,0 +1,131 @@
+{
+  "N001": {
+    "family_id": "N001",
+    "task_id": "N001_T01",
+    "target": "temperature",
+    "predictors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "target_unit": "degC",
+    "predictor_units": [
+      "ADC count",
+      "ADC count",
+      "ADC count",
+      "ADC count"
+    ],
+    "site_device": "One Barcelona-area elder home; gas array",
+    "physical_interpretation": "Gas responses depend on indoor physical conditions; reconstruct temperature from independent uncompensated ADC channels. Exclude humidity/CO2 conversions to avoid compensation ambiguity.",
+    "nominal_seconds": 20
+  },
+  "N003": {
+    "family_id": "N003",
+    "task_id": "N003_T01",
+    "target": "T_out_SF_East (TT140.8)",
+    "predictors": [
+      "T_in_SF (TT140.6)",
+      "Solar_Flow_rate (FT110.1)",
+      "Solar_GTI_irradiation_1 (SS175.2)",
+      "T_outdoor_2 (TT140.5)"
+    ],
+    "target_unit": "degC",
+    "predictor_units": [
+      "degC",
+      "m3/h",
+      "W/m2",
+      "degC"
+    ],
+    "site_device": "Newheat Condatsol, France; main solar field east outlet",
+    "physical_interpretation": "Outlet temperature reconstruction from inlet, flow, incident radiation and ambient temperature. Exclude calculated power and other outlet aliases.",
+    "nominal_seconds": 60
+  },
+  "N004": {
+    "family_id": "N004",
+    "task_id": "N004_T01",
+    "target": "soil-moisture-10cm",
+    "predictors": [
+      "air-temperature",
+      "relative-humidity",
+      "rainfall"
+    ],
+    "target_unit": "%",
+    "predictor_units": [
+      "degC",
+      "%",
+      "mm"
+    ],
+    "site_device": "Kostakioi ADCON S08, Arta",
+    "physical_interpretation": "Soil-water reconstruction from local meteorological drivers; select Kostakioi to avoid documented Kampi unit conflict, Kompoti repair and Vigla relocation, not based on outcomes.",
+    "nominal_seconds": 600
+  },
+  "N005": {
+    "family_id": "N005",
+    "task_id": "N005_T01",
+    "target": "T_30cm",
+    "predictors": [
+      "T_60cm",
+      "T_90cm"
+    ],
+    "target_unit": "degC",
+    "predictor_units": [
+      "degC",
+      "degC"
+    ],
+    "site_device": "Cook Agronomy Farm CAF003; first sorted site identifier",
+    "physical_interpretation": "Vertical soil thermal-profile reconstruction; factory calibrated temperature only. Exclude retrospectively calibrated water content and QC-derived predictors.",
+    "nominal_seconds": 3600
+  },
+  "N006": {
+    "family_id": "N006",
+    "task_id": "N006_T01",
+    "target": "s_m_5",
+    "predictors": [
+      "s_m_20",
+      "s_m_50"
+    ],
+    "target_unit": "m3/m3",
+    "predictor_units": [
+      "m3/m3",
+      "m3/m3"
+    ],
+    "site_device": "Johnston Draw 124ba aspen soil profile",
+    "physical_interpretation": "Depth-profile soil-moisture reconstruction from explicitly non-gap-filled moisture channels. Weather and gap-filled soil temperatures excluded after source audit.",
+    "nominal_seconds": 3600
+  },
+  "N007": {
+    "family_id": "N007",
+    "task_id": "N007_T01",
+    "target": "DO [ml/l]",
+    "predictors": [
+      "Temp [°C]",
+      "Cond [mS/cm]"
+    ],
+    "target_unit": "ml/l",
+    "predictor_units": [
+      "degC",
+      "mS/cm"
+    ],
+    "site_device": "CIM-ECIMAT Vigo; SBE37-SMP-ODO at 1m",
+    "physical_interpretation": "Dissolved oxygen reconstruction from water temperature and conductivity. Oxygen requires an independent optical measurement; temperature/conductivity are not algebraically sufficient to produce it. Target chosen to avoid using temperature-compensated oxygen as predictor of temperature; exclude salinity alias.",
+    "nominal_seconds": 600
+  },
+  "N008": {
+    "family_id": "N008",
+    "task_id": "N008_T01",
+    "target": "B1_T_raw",
+    "predictors": [
+      "B3_T_raw",
+      "P2_T_raw"
+    ],
+    "target_unit": "degC",
+    "predictor_units": [
+      "degC",
+      "degC"
+    ],
+    "site_device": "Matschertal IT25_B1 from nearby B3 and P2",
+    "physical_interpretation": "Spatial air-temperature reconstruction from two independently measured raw stations. Sites fixed using published coordinates before numerical QA; no cleaned variants or RH compensation.",
+    "nominal_seconds": 900
+  }
+}

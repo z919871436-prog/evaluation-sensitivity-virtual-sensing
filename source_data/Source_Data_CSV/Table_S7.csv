@@ -1,0 +1,11 @@
+Comparison,Families,Paired improvement,Conditional lower,Conditional upper
+High-quality subset,10,-0.08376,-0.3445,0.202
+High and medium quality (same primary population),24,-0.01358,-0.1313,0.1026
+Leave-one-domain-out,24,0.01878,-0.1162,0.1504
+Held-out domain: built environment / energy,7,0.1886,—,—
+Held-out domain: environment / agriculture,11,-0.01499,—,—
+Held-out domain: industrial / process,1,0.2391,—,—
+Held-out domain: transportation / infrastructure,1,-0.2519,—,—
+Held-out domain: water,4,-0.1729,—,—
+Largest domain excluded,13,-0.2286,-0.4692,0.02279
+UCI repository excluded,17,-0.1032,-0.2892,0.07636

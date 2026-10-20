@@ -1,0 +1,27 @@
+Candidate family,E / M eligibility,Reason,Before outcomes
+Appliances Energy Prediction,Included / included,Met fixed calibration and split requirements,Yes
+Occupancy Detection (environmental regression reuse),Included / included,Met fixed calibration and split requirements,Yes
+SML2010,Included / included,Met fixed calibration and split requirements,Yes
+Beijing air-quality family,Included / included,Met fixed calibration and split requirements,Yes
+Power Consumption of Tetouan City,Included / included,Met fixed calibration and split requirements,Yes
+Individual Household Electric Power Consumption,Excluded / excluded,Prefix target IQR = 0,Yes
+MetroPT compressor group,Included / included,Met fixed calibration and split requirements,Yes
+MPI Jena weather-station family,Included / included,Met fixed calibration and split requirements,Yes
+NOAA USCRN Hourly02 network,Included / included,Met fixed calibration and split requirements,Yes
+IDEAL Household Energy Dataset,Included / included,Met fixed calibration and split requirements,Yes
+Eawag wastewater UV-vis campaign,Included / included,Met fixed calibration and split requirements,Yes
+USGS Potomac water-quality family,Included / included,Met fixed calibration and split requirements,Yes
+Cubico Kelmarsh / Penmanshiel SCADA,Included / included,Met fixed calibration and split requirements,Yes
+SmartSMEAR Physicum rooftop,Included / included,Met fixed calibration and split requirements,Yes
+COSMOS-UK soil and meteorology,Included / included,Met fixed calibration and split requirements,Yes
+UCI urban Water Treatment Plant,Excluded / excluded,97 training / 24 test windows; minima 100 / 40,Yes
+UKCEH Thames Initiative field water quality,Included / excluded,18 M anchors; minimum 20,Yes
+NAIADES Carouge soil sensors,Included / included,Met fixed calibration and split requirements,Yes
+Horti-M3 Tomato greenhouse,Included / included,Met fixed calibration and split requirements,Yes
+Single Elder Home Monitoring,Included / included,Met fixed calibration and split requirements,Yes
+Condat solar industrial process heat plant,Included / included,Met fixed calibration and split requirements,Yes
+Arta OpenHI monitoring network,Included / included,Met fixed calibration and split requirements,Yes
+Cook Agronomy Farm sensor network,Included / included,Met fixed calibration and split requirements,Yes
+Johnston Draw / Reynolds Creek campaign,Included / included,Met fixed calibration and split requirements,Yes
+CIM-ECIMAT marine station,Included / included,Met fixed calibration and split requirements,Yes
+Matschertal Val Mazia microclimate campaign,Included / included,Met fixed calibration and split requirements,Yes

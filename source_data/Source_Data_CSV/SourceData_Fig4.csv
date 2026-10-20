@@ -1,0 +1,25 @@
+family_id,change_category,normalized_Kendall_distance
+F001,full reversal,1
+F002,partial change,0.6666666666666666
+F003,unchanged,0
+F006,partial change,0.3333333333333333
+F007,unchanged,0
+F010,unchanged,0
+F019,partial change,0.3333333333333333
+F021,unchanged,0
+F023,partial change,0.3333333333333333
+F024,partial change,0.3333333333333333
+F025,partial change,0.3333333333333333
+F031,unchanged,0
+F037,partial change,0.6666666666666666
+F040,partial change,0.3333333333333333
+F049,partial change,0.3333333333333333
+F058,partial change,0.3333333333333333
+F059,partial change,0.3333333333333333
+N001,partial change,0.6666666666666666
+N003,partial change,0.3333333333333333
+N004,partial change,0.3333333333333333
+N005,full reversal,1
+N006,partial change,0.3333333333333333
+N007,partial change,0.6666666666666666
+N008,unchanged,0

@@ -1,0 +1,479 @@
+{
+  "S1": {
+    "title": "Source-family provenance and tasks. Original repositories and records for the evaluated families; links identify the underlying sources.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 1",
+    "file": "Table_S1.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Domain",
+      "Original source"
+    ]
+  },
+  "S2": {
+    "title": "Source-family provenance and tasks. Target and predictor channels retain their original measurement identities.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 2",
+    "file": "Table_S2.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Target channel",
+      "Predictor channels"
+    ]
+  },
+  "S3": {
+    "title": "Source-family provenance and tasks. Nominal acquisition intervals are taken from the underlying source records.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 3",
+    "file": "Table_S3.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Nominal acquisition interval (s)"
+    ]
+  },
+  "S4": {
+    "title": "Full evaluation-protocol outcomes. Normalized chronological-minus-random MAE contrasts and family magnitudes; linked data retain full precision.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 4",
+    "file": "Table_S4.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Ridge contrast",
+      "RF contrast",
+      "LSTM contrast",
+      "S_E"
+    ]
+  },
+  "S5": {
+    "title": "Full matched-test outcomes. Normalized C0-minus-C1 MAE contrasts and family magnitudes; linked data retain full precision.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 5",
+    "file": "Table_S5.csv",
+    "rows": 23,
+    "fields": [
+      "Family",
+      "Ridge contrast",
+      "RF contrast",
+      "LSTM contrast",
+      "S_M"
+    ]
+  },
+  "S6": {
+    "title": "Sensitivity-prediction records. Observed sensitivity, held-out predictions and paired absolute errors; linked data retain full precision.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 6",
+    "file": "Table_S6.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Observed S_E",
+      "Three-descriptor prediction",
+      "Mean prediction",
+      "Predictor absolute error",
+      "Baseline absolute error"
+    ]
+  },
+  "S7": {
+    "title": "Existing robustness checks. Reported robustness comparisons with their original populations and conditional intervals.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 7",
+    "file": "Table_S7.csv",
+    "rows": 10,
+    "fields": [
+      "Comparison",
+      "Families",
+      "Paired improvement",
+      "Conditional lower",
+      "Conditional upper"
+    ]
+  },
+  "S8": {
+    "title": "Point ordering and winner records. Aggregate point ordering, chronological winners and agreement across partitions.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 8",
+    "file": "Table_S8.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Kendall distance",
+      "Order change",
+      "Chronological winner",
+      "Matching partitions"
+    ]
+  },
+  "S9": {
+    "title": "Default regret. Regret fractions under the two cross-fitted defaults; linked data retain full precision.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 9",
+    "file": "Table_S9.csv",
+    "rows": 24,
+    "fields": [
+      "Family",
+      "Modal-winner regret (fraction)",
+      "Normalized-MAE-default regret (fraction)"
+    ]
+  },
+  "S10": {
+    "title": "Fixed evaluation and model specification",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 10",
+    "file": "Table_S10.csv",
+    "rows": 12,
+    "fields": [
+      "Component",
+      "Specification"
+    ]
+  },
+  "S11": {
+    "title": "Held-out sensitivity prediction",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 11",
+    "file": "Table_S11.csv",
+    "rows": 3,
+    "fields": [
+      "Predictor",
+      "LOFO MAE",
+      "LOFO RMSE"
+    ]
+  },
+  "S12": {
+    "title": "Point ordering, winners and default regret",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 12",
+    "file": "Table_S12.csv",
+    "rows": 7,
+    "fields": [
+      "Endpoint",
+      "Summary",
+      "Value"
+    ]
+  },
+  "S12A_Eligibility": {
+    "title": "Primary-candidate eligibility. These are pre-outcome feasibility decisions under the fixed task, calibration and split rules. Inclusion refers to the resulting E or M population, not the wider discovery inventory.",
+    "source": "NS_ARTICLE_v2_0_SUPPLEMENT_DRAFT.md Table 13",
+    "file": "Table_S12A_Eligibility.csv",
+    "rows": 26,
+    "fields": [
+      "Candidate family",
+      "E / M eligibility",
+      "Reason",
+      "Before outcomes"
+    ]
+  },
+  "S13_1": {
+    "title": "Validation seed losses — validation seed losses",
+    "source": "11_Supplement/ActionabilityData/validation_seed_losses.csv",
+    "file": "Table_S13_1.csv",
+    "rows": 936,
+    "fields": [
+      "family",
+      "view",
+      "model",
+      "seed",
+      "native_mae"
+    ]
+  },
+  "S14_1": {
+    "title": "Validation class losses — validation class mean losses",
+    "source": "11_Supplement/ActionabilityData/validation_class_mean_losses.csv",
+    "file": "Table_S14_1.csv",
+    "rows": 360,
+    "fields": [
+      "family",
+      "view",
+      "model",
+      "mean_native_mae",
+      "seed_sd_population"
+    ]
+  },
+  "S15_1": {
+    "title": "Future seed/class losses — future seed losses",
+    "source": "11_Supplement/ActionabilityData/future_seed_losses.csv",
+    "file": "Table_S15_1.csv",
+    "rows": 312,
+    "fields": [
+      "family",
+      "model",
+      "seed",
+      "native_mae"
+    ]
+  },
+  "S15_2": {
+    "title": "Future seed/class losses — future class losses",
+    "source": "11_Supplement/ActionabilityData/future_class_losses.csv",
+    "file": "Table_S15_2.csv",
+    "rows": 120,
+    "fields": [
+      "family",
+      "model",
+      "mean_native_mae",
+      "seed_sd_population",
+      "Q",
+      "normalized_mae",
+      "native_excess",
+      "normalized_excess"
+    ]
+  },
+  "S16_1": {
+    "title": "Choices and comparator records — selection decisions",
+    "source": "11_Supplement/ActionabilityData/selection_decisions.csv",
+    "file": "Table_S16_1.csv",
+    "rows": 192,
+    "fields": [
+      "family",
+      "strategy",
+      "model"
+    ]
+  },
+  "S16_2": {
+    "title": "Choices and comparator records — secondary comparisons",
+    "source": "11_Supplement/ActionabilityData/secondary_comparisons.csv",
+    "file": "Table_S16_2.csv",
+    "rows": 7,
+    "fields": [
+      "comparator",
+      "mean_difference",
+      "tail_difference",
+      "mean_CI_low",
+      "mean_CI_high",
+      "role"
+    ]
+  },
+  "S16_3": {
+    "title": "Choices and comparator records — tie traces",
+    "source": "11_Supplement/ActionabilityData/tie_traces.csv",
+    "file": "Table_S16_3.csv",
+    "rows": 72,
+    "fields": [
+      "family",
+      "stage",
+      "minimum",
+      "candidates",
+      "tau"
+    ]
+  },
+  "S16_4": {
+    "title": "Choices and comparator records — prr scores",
+    "source": "11_Supplement/ActionabilityData/prr_scores.csv",
+    "file": "Table_S16_4.csv",
+    "rows": 120,
+    "fields": [
+      "family",
+      "model",
+      "prr",
+      "prr_over_Q"
+    ]
+  },
+  "S16_5": {
+    "title": "Choices and comparator records — selection disagreement",
+    "source": "11_Supplement/ActionabilityData/selection_disagreement.csv",
+    "file": "Table_S16_5.csv",
+    "rows": 24,
+    "fields": [
+      "family",
+      "R",
+      "C",
+      "P",
+      "PRR",
+      "R_vs_C",
+      "C_vs_P",
+      "R_vs_P",
+      "PRR_vs_B2",
+      "PRR_vs_B3",
+      "C_P_COINCIDENT"
+    ]
+  },
+  "S17_1": {
+    "title": "Future regret and primary paired records — future regrets",
+    "source": "11_Supplement/ActionabilityData/future_regrets.csv",
+    "file": "Table_S17_1.csv",
+    "rows": 192,
+    "fields": [
+      "family",
+      "strategy",
+      "model",
+      "ordinary",
+      "stabilized",
+      "native_excess",
+      "normalized_mae",
+      "normalized_excess",
+      "oracle",
+      "Q",
+      "denominator",
+      "floor_active",
+      "numerical_event_id"
+    ]
+  },
+  "S17_2": {
+    "title": "Future regret and primary paired records — paired primary contrast",
+    "source": "11_Supplement/ActionabilityData/paired_primary_contrast.csv",
+    "file": "Table_S17_2.csv",
+    "rows": 24,
+    "fields": [
+      "family",
+      "domain",
+      "B2",
+      "PRR",
+      "B2_minus_PRR"
+    ]
+  },
+  "S17_3": {
+    "title": "Future regret and primary paired records — future oracle losses",
+    "source": "11_Supplement/ActionabilityData/future_oracle_losses.csv",
+    "file": "Table_S17_3.csv",
+    "rows": 24,
+    "fields": [
+      "family",
+      "oracle_native_mae",
+      "Q",
+      "denominator",
+      "floor",
+      "floor_active"
+    ]
+  },
+  "S18_1": {
+    "title": "All tail summaries — tail metric records",
+    "source": "11_Supplement/ActionabilityData/tail_metric_records.csv",
+    "file": "Table_S18_1.csv",
+    "rows": 8,
+    "fields": [
+      "strategy",
+      "upper_quarter_conditional_mean",
+      "mean",
+      "median",
+      "maximum"
+    ]
+  },
+  "S19_1": {
+    "title": "All family influence records — influence records",
+    "source": "11_Supplement/ActionabilityData/influence_records.csv",
+    "file": "Table_S19_1.csv",
+    "rows": 24,
+    "fields": [
+      "mean_difference",
+      "tail_difference",
+      "removed_family"
+    ]
+  },
+  "S19_2": {
+    "title": "All family influence records — family contributions",
+    "source": "11_Supplement/ActionabilityData/family_contributions.csv",
+    "file": "Table_S19_2.csv",
+    "rows": 24,
+    "fields": [
+      "family",
+      "paired_difference",
+      "signed_mean_contribution",
+      "absolute_share",
+      "largest_absolute_contribution"
+    ]
+  },
+  "S20_1": {
+    "title": "All domain records — domain summaries",
+    "source": "11_Supplement/ActionabilityData/domain_summaries.csv",
+    "file": "Table_S20_1.csv",
+    "rows": 5,
+    "fields": [
+      "domain",
+      "families",
+      "mean_b2",
+      "mean_prr",
+      "mean_difference",
+      "median_b2",
+      "median_prr",
+      "median_difference",
+      "tail_b2",
+      "tail_prr",
+      "tail_difference",
+      "max_b2",
+      "max_prr",
+      "wins",
+      "ties",
+      "losses"
+    ]
+  },
+  "S20_2": {
+    "title": "All domain records — leave one domain out",
+    "source": "11_Supplement/ActionabilityData/leave_one_domain_out.csv",
+    "file": "Table_S20_2.csv",
+    "rows": 5,
+    "fields": [
+      "removed_domain",
+      "remaining_families",
+      "mean_b2",
+      "mean_prr",
+      "mean_difference",
+      "median_b2",
+      "median_prr",
+      "median_difference",
+      "tail_b2",
+      "tail_prr",
+      "tail_difference",
+      "max_b2",
+      "max_prr",
+      "wins",
+      "ties",
+      "losses"
+    ]
+  },
+  "S21_1": {
+    "title": "120 numerical checks — numerical consistency log",
+    "source": "11_Supplement/ActionabilityData/numerical_consistency_log.csv",
+    "file": "Table_S21_1.csv",
+    "rows": 120,
+    "fields": [
+      "family",
+      "model",
+      "Q",
+      "L_class",
+      "L_oracle",
+      "oracle_over_Q",
+      "floor_active",
+      "stable_regret",
+      "direct_regret_if_applicable",
+      "direct_check_status",
+      "absolute_difference",
+      "relative_difference",
+      "tolerance",
+      "consistency_pass",
+      "status",
+      "stable_reference_check"
+    ]
+  },
+  "S22_1": {
+    "title": "Fit and family accounting — final family accounting",
+    "source": "11_Supplement/ActionabilityData/final_family_accounting.csv",
+    "file": "Table_S22_1.csv",
+    "rows": 24,
+    "fields": [
+      "family",
+      "completed_fits",
+      "phases",
+      "seed_coverage",
+      "provenance"
+    ]
+  },
+  "S22_2": {
+    "title": "Fit and family accounting — final fit accounting",
+    "source": "11_Supplement/ActionabilityData/final_fit_accounting.csv",
+    "file": "Table_S22_2.csv",
+    "rows": 1248,
+    "fields": [
+      "manifest_index",
+      "fit_id",
+      "family",
+      "phase",
+      "model",
+      "seed",
+      "status",
+      "attempt",
+      "provenance",
+      "job_hash"
+    ]
+  },
+  "S22_3": {
+    "title": "Fit and family accounting — final refit manifest",
+    "source": "11_Supplement/ActionabilityData/final_refit_manifest.csv",
+    "file": "Table_S22_3.csv",
+    "rows": 312,
+    "fields": [
+      "family",
+      "model",
+      "seed",
+      "model_sha256",
+      "preprocessing_sha256"
+    ]
+  }
+}

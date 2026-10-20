@@ -1,0 +1,13 @@
+Component,Specification
+Target,Contemporaneous reconstruction from exogenous channels; no target lags
+Calibration,Earliest ≥128 complete pairs spanning ≥127 native intervals; prefix excluded from base fitting/testing
+Window,Four native observations; stride one; no session crossing
+E,Random development test versus reserved later test; matched train/test counts
+M,"Common anchors; C1 permits shared support, C0 purges intersections; matched stratified training"
+Ridge,Penalty 1; SVD solver
+RF,200 trees; depth 12; minimum leaf 5; all split features
+LSTM,32 hidden units; 30 epochs; batch 64; Adam 0.001; clipping 1
+Early characteristics,Log-compressed target level change; native-step target dependence; median predictor–target dependence
+Sensitivity prediction,Fixed Ridge; training-fold standardization; nonnegative predictions; 24-fold family holdout
+Default comparison,Training-family mean sensitivity; one-descriptor secondary predictor
+Uncertainty,"10,000 paired family-tuple resamples conditional on fitted predictions/defaults"

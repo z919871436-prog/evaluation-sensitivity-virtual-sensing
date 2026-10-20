@@ -1,0 +1,21 @@
+panel,element,text
+a,scope,24 source families; one fixed reconstruction task per family
+a,comparison,"Signed E: S1 versus S4 (24 families)
+Matched-test M: C1 versus C0 (23 families)"
+a,prediction,"Held-out sensitivity prediction
+Early-record descriptors; 24 LOFO folds"
+a,opportunity,"Ordering and retrospective opportunity
+Cross-fitted defaults; reporting oracle"
+a,models,"Original comparisons: Ridge, RF and LSTM"
+b,scope,Separately frozen actionability test within the same 24 development lineages
+b,views,"R / C / P
+Pre-deployment validation"
+b,choice,"PRR and comparators
+Commit class choices"
+b,refit,"All-H refit
+Shared candidate models"
+b,future,"Reserved F scoring
+No future selection input"
+b,models,"Five classes: Ridge, RF, HGB, MLP and LSTM"
+b,oracle,Future oracle: reporting-only reference
+b,chronology,Pre-outcome experimental specification and choices   |   Post-outcome Article synthesis

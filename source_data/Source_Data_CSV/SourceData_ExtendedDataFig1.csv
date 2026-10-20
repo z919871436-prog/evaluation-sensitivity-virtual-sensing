@@ -1,0 +1,70 @@
+family_id,display_name,domain_group,model,normalized_contrast
+F001,Appliance energy,Built environment / energy,Ridge,-0.0052748758882357385
+F001,Appliance energy,Built environment / energy,RF,0.06996919867055833
+F001,Appliance energy,Built environment / energy,LSTM,-0.007923104119923766
+F002,Occupancy CO₂,Built environment / energy,Ridge,0.003018414061199987
+F002,Occupancy CO₂,Built environment / energy,RF,0.02419998429700706
+F002,Occupancy CO₂,Built environment / energy,LSTM,0.0075808735910648664
+F003,SML indoor temperature,Built environment / energy,Ridge,-0.00010317076809088415
+F003,SML indoor temperature,Built environment / energy,RF,0.043911316749387586
+F003,SML indoor temperature,Built environment / energy,LSTM,0.0006572028437925422
+F006,Beijing PM₂.₅,Environment / agriculture,Ridge,-0.0020067508148128815
+F006,Beijing PM₂.₅,Environment / agriculture,RF,0.02705793384592745
+F006,Beijing PM₂.₅,Environment / agriculture,LSTM,0.003971394943767408
+F007,Tetouan power,Built environment / energy,Ridge,-0.0001385652514869793
+F007,Tetouan power,Built environment / energy,RF,0.020320551669461902
+F007,Tetouan power,Built environment / energy,LSTM,-0.0010044506982931141
+F010,MetroPT oil temperature,Transportation / infrastructure,Ridge,0.004852659210438459
+F010,MetroPT oil temperature,Transportation / infrastructure,RF,-0.006479223834953943
+F010,MetroPT oil temperature,Transportation / infrastructure,LSTM,0.01608352705945938
+F019,Jena temperature,Environment / agriculture,Ridge,-0.002398648255592663
+F019,Jena temperature,Environment / agriculture,RF,0.1876565308487879
+F019,Jena temperature,Environment / agriculture,LSTM,0.05849070404759283
+F021,USCRN soil,Environment / agriculture,Ridge,-0.0015029512763342682
+F021,USCRN soil,Environment / agriculture,RF,0.0742652810467827
+F021,USCRN soil,Environment / agriculture,LSTM,0.005369871717249026
+F023,IDEAL temperature,Built environment / energy,Ridge,-0.0003921695109170287
+F023,IDEAL temperature,Built environment / energy,RF,-0.010379034514119256
+F023,IDEAL temperature,Built environment / energy,LSTM,0.0005348763625563727
+F024,Eawag turbidity,Water,Ridge,0.0010217016997266402
+F024,Eawag turbidity,Water,RF,0.019808648953193425
+F024,Eawag turbidity,Water,LSTM,0.0058249546260737035
+F025,Potomac water pH,Water,Ridge,0.00037673486697032007
+F025,Potomac water pH,Water,RF,0.06337440017716013
+F025,Potomac water pH,Water,LSTM,-0.004949904401505483
+F031,Wind-farm SCADA,Built environment / energy,Ridge,-0.008690806707407957
+F031,Wind-farm SCADA,Built environment / energy,RF,0.030251889647622873
+F031,Wind-farm SCADA,Built environment / energy,LSTM,-0.03718021542849246
+F037,SmartSMEAR temperature,Environment / agriculture,Ridge,0.00569967911748077
+F037,SmartSMEAR temperature,Environment / agriculture,RF,0.03131414910576979
+F037,SmartSMEAR temperature,Environment / agriculture,LSTM,0.01425989284953683
+F040,COSMOS-UK soil moisture,Environment / agriculture,Ridge,0.05238511547920306
+F040,COSMOS-UK soil moisture,Environment / agriculture,RF,0.9678535626237474
+F040,COSMOS-UK soil moisture,Environment / agriculture,LSTM,0.33447634417856675
+F058,Carouge soil moisture,Environment / agriculture,Ridge,0.0032630398946808595
+F058,Carouge soil moisture,Environment / agriculture,RF,0.3102291605506874
+F058,Carouge soil moisture,Environment / agriculture,LSTM,-0.0025619722148484984
+F059,Tomato soil temperature,Environment / agriculture,Ridge,0.005002841268869962
+F059,Tomato soil temperature,Environment / agriculture,RF,0.0436036452865306
+F059,Tomato soil temperature,Environment / agriculture,LSTM,0.0200696448941249
+N001,Elder-home temperature,Built environment / energy,Ridge,-0.0008253675800977598
+N001,Elder-home temperature,Built environment / energy,RF,0.042408355737417525
+N001,Elder-home temperature,Built environment / energy,LSTM,0.00767275249608981
+N003,Condat solar temperature,Industrial / process,Ridge,0.019505675083860325
+N003,Condat solar temperature,Industrial / process,RF,-0.4924532968961319
+N003,Condat solar temperature,Industrial / process,LSTM,-0.32250888465510014
+N004,Arta soil moisture,Environment / agriculture,Ridge,-0.0025999333721765886
+N004,Arta soil moisture,Environment / agriculture,RF,0.012815390301447804
+N004,Arta soil moisture,Environment / agriculture,LSTM,0.00019479820351173515
+N005,Cook Farm soil temperature,Environment / agriculture,Ridge,0.0005264914410762215
+N005,Cook Farm soil temperature,Environment / agriculture,RF,0.053179315148130984
+N005,Cook Farm soil temperature,Environment / agriculture,LSTM,-0.009461810163395297
+N006,Johnston Draw soil moisture,Environment / agriculture,Ridge,0.001133569453050299
+N006,Johnston Draw soil moisture,Environment / agriculture,RF,0.22519270357747562
+N006,Johnston Draw soil moisture,Environment / agriculture,LSTM,-0.014489844187982302
+N007,CIM marine oxygen,Water,Ridge,0.0012277311054506564
+N007,CIM marine oxygen,Water,RF,0.004667365353236593
+N007,CIM marine oxygen,Water,LSTM,0.03223233477676603
+N008,Matschertal temperature,Environment / agriculture,Ridge,-0.000365395523723774
+N008,Matschertal temperature,Environment / agriculture,RF,0.006032075704063636
+N008,Matschertal temperature,Environment / agriculture,LSTM,0.0015855620528281787

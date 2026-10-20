@@ -1,0 +1,6 @@
+population,registry_N,eligible_N,available_N,missing_family_ids,design_excluded_ids,coverage_status,analysis_status,required_for_success,notes
+R1_HIGH_ONLY,10,10,10,,,EVALUABLE_FROM_M04A,EVALUABLE,True,No incomplete-population LOFO substitution; eligibility exclusions precede coverage.
+R2_CALIBRATION_AVAILABLE,28,25,24,F004,F008;F047;N009,PARTIALLY_EVALUABLE,NOT EVALUABLE UNDER CURRENT M04A AUTHORIZATION,False,No incomplete-population LOFO substitution; eligibility exclusions precede coverage.
+R3_HIGH_MEDIUM,27,24,24,,F008;F013;F047,EVALUABLE_FROM_M04A,EVALUABLE,False,No incomplete-population LOFO substitution; eligibility exclusions precede coverage.
+R4_COMPLETE,31,27,24,F004;F030;F053,F008;F013;F047;N009,PARTIALLY_EVALUABLE,NOT EVALUABLE UNDER CURRENT M04A AUTHORIZATION,False,No incomplete-population LOFO substitution; eligibility exclusions precede coverage.
+R5_DOMAIN,26,24,24,,F008;F047,EVALUABLE_FROM_M04A,EVALUABLE,True,No incomplete-population LOFO substitution; eligibility exclusions precede coverage.

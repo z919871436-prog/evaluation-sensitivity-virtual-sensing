@@ -1,0 +1,25 @@
+Family,Kendall distance,Order change,Chronological winner,Matching partitions
+Appliance energy,1,full reversal,Ridge,3
+Occupancy CO₂,0.6667,partial change,LSTM,3
+SML indoor temperature,0,unchanged,RF,3
+Beijing PM₂.₅,0.3333,partial change,LSTM,3
+Tetouan power,0,unchanged,RF,2
+MetroPT oil temperature,0,unchanged,RF,3
+Jena temperature,0.3333,partial change,LSTM,2
+USCRN soil,0,unchanged,RF,3
+IDEAL temperature,0.3333,partial change,LSTM,3
+Eawag turbidity,0.3333,partial change,LSTM,3
+Potomac water pH,0.3333,partial change,LSTM,3
+Wind-farm SCADA,0,unchanged,RF,2
+SmartSMEAR temperature,0.6667,partial change,Ridge,3
+COSMOS-UK soil moisture,0.3333,partial change,RF,3
+Thames water pH,0.3333,partial change,RF,2
+Carouge soil moisture,0.3333,partial change,RF,3
+Tomato soil temperature,0.3333,partial change,LSTM,3
+Elder-home temperature,0.6667,partial change,Ridge,3
+Condat solar temperature,0.3333,partial change,LSTM,3
+Arta soil moisture,0.3333,partial change,LSTM,2
+Cook Farm soil temperature,1,full reversal,LSTM,2
+Johnston Draw soil moisture,0.3333,partial change,LSTM,3
+CIM marine oxygen,0.6667,partial change,Ridge,3
+Matschertal temperature,0,unchanged,RF,3

@@ -1,0 +1,14 @@
+family_id,file,url,sha256,bytes
+N001,12_SD02_Evidence\raw\N001\data.csv,https://archive.ics.uci.edu/static/public/799/data.csv,49a7429b1d1f9253e39fce101ae6cd47522ea6c5c6c15123366d6dda6877b363,36287827
+N003,12_SD02_Evidence\raw\N003\data_2020.csv,https://zenodo.org/records/18800051/files/data_2020.csv?download=1,b0c6711414378891ee0897b5d63ab7e51605c22754157aae8a445dff99df71a6,85225067
+N003,12_SD02_Evidence\raw\N003\Condat__parameters.json,https://zenodo.org/records/18800051/files/Condat__parameters.json?download=1,75cf2bd0da4b0bc9f99590f47b78681fa19ad4c5fdbc26e5f923087921fef8fe,5991
+N003,12_SD02_Evidence\raw\N003\SunPeek Power Check report.pdf,https://zenodo.org/records/18800051/files/SunPeek%20Power%20Check%20report.pdf?download=1,717d27f88fe0fc94540fd243238d65da2e9ed073f1e4676d3583b9bb78111b80,631298
+N004,12_SD02_Evidence\raw\N004\file_list_all.txt,https://zenodo.org/records/21703750/files/file_list_all.txt?download=1,01b5326512b7d04854b0591e9ef88925e698e11aae5ec96a8c19afb18f257505,1408
+N004,12_SD02_Evidence\raw\N004\dataset-grecia.zip,https://zenodo.org/records/21703750/files/dataset-grecia.zip?download=1,ce73fe7b69ce54ab405909ef92285f19259e0650bddf00015a3be6c20e0952f8,36627371
+N004,12_SD02_Evidence\raw\N004\readme.pdf,https://zenodo.org/records/21703750/files/readme.pdf?download=1,50062ed364a79d0b95862a44cada1f9bf0b9e10d03427a6e2b140624b24ceccd,964740
+N005,12_SD02_Evidence\raw\N005\CAF_Sensor_Dataset_2.zip,https://ndownloader.figshare.com/files/44335805,b4098c5a5b6499477794f2d0bdb797fb4fa495b80dd8ed97d0befa531e1eb5ff,38969086
+N006,12_SD02_Evidence\raw\N006\Instrumentation_Information_1.pdf,https://ndownloader.figshare.com/files/44572336,42a9f5e315fc7ffaf604bfb478271c0a013f55e2dd16722acfe2e779260560a8,57136
+N006,12_SD02_Evidence\raw\N006\READMEJohnston_Draw_Dataset_20180206.pdf,https://ndownloader.figshare.com/files/44572342,9eccfb74849d40e402c5211eeba7cddf7430cec64f6ab5d4d810a27705dc14d6,118110
+N006,12_SD02_Evidence\raw\N006\weather_data_124b.csv,https://ndownloader.figshare.com/files/44572348,4e96bbad2ecb975e7d325f8b265917cba4581c309203269fc12a8f96f9f4a9cd,6246861
+N007,12_SD02_Evidence\raw\N007\989649.txt,https://doi.pangaea.de/10.1594/PANGAEA.989649?format=textfile,aaf14025669b2833bc51b3d0f36a19faeaa6c0f8659e05cf1cc232d1aedeb3f2,12517316
+N008,12_SD02_Evidence\raw\N008\964705.txt,https://doi.pangaea.de/10.1594/PANGAEA.964705?format=textfile,b772b7a84ad103cf516f5f411f80d73ed45d08cbd78dc822538fb527a5b43682,104405782

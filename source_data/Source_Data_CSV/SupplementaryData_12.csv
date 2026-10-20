@@ -1,0 +1,25 @@
+family_id,task_id,S_E,signed_family_contrast,status,models_in_aggregation,aggregation
+F001,F001_T01,0.6739995203409765,0.6739995203409765,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F002,F002_T01,2.2606504595917114,2.2606504595917114,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F003,F003_T01,0.15434718280501253,0.15434718280501253,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F006,F006_T01,0.013049661141711738,0.013049661141711738,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F007,F007_T01,0.02946137051731985,0.02946137051731985,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F010,F010_T01,0.06575802745154327,0.043758432304816575,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F019,F019_T01,3.812344240333617,3.812344240333617,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F021,F021_T01,1.1545292125770772,1.1545292125770772,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F023,F023_T01,0.011817199937376288,-0.011817199937376288,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F024,F024_T01,0.07411620917082301,0.016282883716320463,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F025,F025_T02,1.172369894223033,1.172369894223033,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F031,F031_T01,0.3845820431407246,-0.3845820431407246,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F037,F037_T01,7.574135147306571,7.574135147306571,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F040,F040_T01,3.222474661683506,3.222474661683506,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F049,F049_T01,0.013433133795981964,-0.013433133795981964,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F058,F058_T01,3.5510251530902384,3.5510251530902384,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+F059,F059_T01,0.25750529443033754,0.25750529443033754,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N001,N001_T01,1.2189361578596507,1.2189361578596507,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N003,N003_T01,7.153617873301115,-7.153617873301115,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N004,N004_T01,0.3762439410786981,-0.3762439410786981,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N005,N005_T01,0.062146541924565125,-0.04006833703705072,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N006,N006_T01,3.1769884330924065,3.1769884330924065,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N007,N007_T01,2.051045297049504,2.051045297049504,COMPLETE,3,median absolute model-specific normalized contrast; no partial median
+N008,N008_T01,0.057181198527919704,-0.057181198527919704,COMPLETE,3,median absolute model-specific normalized contrast; no partial median

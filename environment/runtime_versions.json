@@ -1,0 +1,33 @@
+{
+  "packaging_observed": {
+    "Python": "3.10.20",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "packages": {
+      "numpy": "2.0.1",
+      "pandas": "2.3.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "torch": "2.5.1",
+      "matplotlib": "3.10.8",
+      "pillow": "11.1.0",
+      "psutil": "7.2.2",
+      "PyMuPDF": "1.27.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "actionability_certified": {
+    "Python": "3.10.20",
+    "numpy": "2.0.1",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "torch": "2.5.1"
+  },
+  "historical_original": "See original_runtime.txt",
+  "thread_controls": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "rng": "numpy Generator PCG64; original and actionability use distinct frozen seeds; see source"
+}

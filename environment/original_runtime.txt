@@ -1,0 +1,17 @@
+[LOCAL ENVIRONMENT PATH OMITTED]
+3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]
+Windows-10-10.0.26100-SP0
+torch=2.5.1
+CUDA=12.1
+GPU=NVIDIA GeForce RTX 4050 Laptop GPU
+sklearn=1.7.2
+numpy=2.0.1
+pandas=2.3.3
+scipy=1.15.3
+deterministic_algorithms=True; TF32=False; CUBLAS_WORKSPACE_CONFIG=:4096:8
+CPU worker processes=2; RF n_jobs=4; torch threads=1
+LSTM fits vectorized as independent parameter blocks; per-fit loss and gradient clipping; validated against separate torch.nn.LSTM/Adam on synthetic data.
+Preparation uses bundled Python to preserve original pandas pickle compatibility.
+Preparation runtime: [LOCAL ENVIRONMENT PATH OMITTED]
+3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+Preparation pandas=3.0.1; numpy=2.3.5

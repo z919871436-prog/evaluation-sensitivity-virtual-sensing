@@ -1,0 +1,11 @@
+NC_figure,original_key,source_data_files,status,values_changed
+Fig. 1,Fig1,source_data/Source_Data_CSV/SourceData_Fig1.csv,PASS,NO
+Fig. 2,Fig2,source_data/Source_Data_CSV/SourceData_Fig2.csv; source_data/Source_Data_CSV/SourceData_Fig2_magnitude.csv,PASS,NO
+Fig. 3,Fig3,source_data/Source_Data_CSV/SourceData_Fig3.csv; source_data/Source_Data_CSV/SourceData_Fig3_correlation.csv; source_data/Source_Data_CSV/SourceData_Fig3_summary.csv,PASS,NO
+Fig. 4,Fig4,source_data/Source_Data_CSV/SourceData_Fig4.csv; source_data/Source_Data_CSV/SourceData_Fig4_counts.csv; source_data/Source_Data_CSV/SourceData_Fig4_regrets.csv; source_data/Source_Data_CSV/SourceData_Fig4_summary.csv; source_data/Source_Data_CSV/SourceData_Fig4_winners.csv,PASS,NO
+Fig. 5,Fig5,source_data/Source_Data_CSV/SourceData_Fig5.csv; source_data/Source_Data_CSV/SourceData_Fig5_summary.csv,PASS,NO
+Fig. 6,Fig6,source_data/Source_Data_CSV/SourceData_Fig6.csv; source_data/Source_Data_CSV/SourceData_Fig6_domains.csv; source_data/Source_Data_CSV/SourceData_Fig6_domain_omissions.csv; source_data/Source_Data_CSV/SourceData_Fig6_F025.csv; source_data/Source_Data_CSV/SourceData_Fig6_summary.csv,PASS,NO
+Supplementary Fig. 1,ExtendedDataFig1,source_data/Source_Data_CSV/SourceData_ExtendedDataFig1.csv; source_data/Source_Data_CSV/SourceData_ExtendedDataFig1_magnitude.csv,PASS,NO
+Supplementary Fig. 2,SupplementaryFig1,source_data/Source_Data_CSV/SourceData_SupplementaryFig1.csv,PASS,NO
+Supplementary Fig. 3,SupplementaryFig2,source_data/Source_Data_CSV/SourceData_SupplementaryFig2.csv,PASS,NO
+Supplementary Fig. 4,SupplementaryFig3,source_data/Source_Data_CSV/SourceData_SupplementaryFig3.csv,PASS,NO

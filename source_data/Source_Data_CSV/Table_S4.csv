@@ -1,0 +1,25 @@
+Family,Ridge contrast,RF contrast,LSTM contrast,S_E
+Appliance energy,0.1921,1.364,0.674,0.674
+Occupancy CO₂,1.778,2.646,2.261,2.261
+SML indoor temperature,0.08975,0.1872,0.1543,0.1543
+Beijing PM₂.₅,0.003496,0.05488,0.01305,0.01305
+Tetouan power,-0.003775,0.1196,0.02946,0.02946
+MetroPT oil temperature,0.04376,-0.1966,0.06576,0.06576
+Jena temperature,3.903,3.812,3.321,3.812
+USCRN soil,1.153,1.157,1.155,1.155
+IDEAL temperature,-0.01182,0.0004232,-0.02095,0.01182
+Eawag turbidity,-0.1045,0.07412,0.01628,0.07412
+Potomac water pH,1.363,1.172,0.8739,1.172
+Wind-farm SCADA,-0.2425,-0.3846,-0.4036,0.3846
+SmartSMEAR temperature,-0.1542,8.231,7.574,7.574
+COSMOS-UK soil moisture,-1.015,3.257,3.222,3.222
+Thames water pH,-0.01147,-0.03122,-0.01343,0.01343
+Carouge soil moisture,-0.1738,4.461,3.551,3.551
+Tomato soil temperature,0.3534,0.2575,0.2147,0.2575
+Elder-home temperature,-0.4125,1.58,1.219,1.219
+Condat solar temperature,-25.52,-0.02027,-7.154,7.154
+Arta soil moisture,-0.4029,-0.3411,-0.3762,0.3762
+Cook Farm soil temperature,-0.04007,0.1954,-0.06215,0.06215
+Johnston Draw soil moisture,3.177,4.985,2.508,3.177
+CIM marine oxygen,1.338,2.203,2.051,2.051
+Matschertal temperature,-0.06418,-0.0418,-0.05718,0.05718

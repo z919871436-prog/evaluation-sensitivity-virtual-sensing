@@ -1,0 +1,1 @@
+Existing generated-array demonstration source. Run `python -B examples/test_synthetic.py` in the recorded environment. It includes seven unittest cases and a tiny generated-data Ridge fit. This checks software interfaces and is not scientific validation of paper findings. Expected output: seven passing tests.

@@ -1,0 +1,25 @@
+Family,Modal-winner regret (fraction),Normalized-MAE-default regret (fraction)
+Appliance energy,0.4058,0.9797
+Occupancy CO₂,0,0.06182
+SML indoor temperature,0.05039,0
+Beijing PM₂.₅,0,0.02237
+Tetouan power,0.04248,0
+MetroPT oil temperature,0.614,0
+Jena temperature,0,0.01501
+USCRN soil,0.04927,0
+IDEAL temperature,0,0.03748
+Eawag turbidity,0,0.04
+Potomac water pH,0,0.03615
+Wind-farm SCADA,0.01573,0
+SmartSMEAR temperature,0.4166,0.4149
+COSMOS-UK soil moisture,0.1674,0.1674
+Thames water pH,0.002448,0
+Carouge soil moisture,0.04657,0
+Tomato soil temperature,0,0.0326
+Elder-home temperature,0.4134,0.3591
+Condat solar temperature,0,0.01642
+Arta soil moisture,0,0.007032
+Cook Farm soil temperature,0,0.2483
+Johnston Draw soil moisture,0,0.02094
+CIM marine oxygen,0.06702,0.04784
+Matschertal temperature,0.02607,0

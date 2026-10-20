@@ -1,0 +1,25 @@
+Family,Target channel,Predictor channels
+Appliance energy,Appliances,T1; RH_1; T2; RH_2; T3; RH_3
+Occupancy CO₂,CO2,Temperature; Humidity; Light
+SML indoor temperature,Temperature_Comedor_Sensor,Humedad_Comedor_Sensor; Lighting_Comedor_Sensor; CO2_Comedor_Sensor; Temperature_Exterior_Sensor
+Beijing PM₂.₅,pm2.5,DEWP; TEMP; PRES; cbwd
+Tetouan power,Zone 1 Power Consumption,Temperature; Humidity; Wind Speed; general diffuse flows; diffuse flows
+MetroPT oil temperature,Oil_temperature,TP2; TP3; Motor_current; Reservoirs
+Jena temperature,T (degC),p (mbar); wv (m/s); wd (deg); SWDR (W/m²); rain (mm)
+USCRN soil,soil,temp; solar; RH
+IDEAL temperature,temperature,humidity
+Eawag turbidity,turbimax_turbidity_fnu,scan_temperature_degc; cs2_flow_l_s
+Potomac water pH,00400,00010; 00095; 00300
+Wind-farm SCADA,Power (kW),Wind speed (m/s)
+SmartSMEAR temperature,KUM_META.t,KUM_META.rh; KUM_META.p; KUM_META.ws
+COSMOS-UK soil moisture,tdt1_vwc,ta; pa; swin; rh
+Thames water pH,Field_pH,Water_Temperature (oC); Conductivity_(µS/cm)
+Carouge soil moisture,water_SOIL,temp_SOIL; conduct_SOIL
+Tomato soil temperature,Soil temperature (土壤温度),空气温度; 相对湿度
+Elder-home temperature,temperature,MOX1; MOX2; MOX3; MOX4
+Condat solar temperature,T_out_SF_East (TT140.8),T_in_SF (TT140.6); Solar_Flow_rate (FT110.1); Solar_GTI_irradiation_1 (SS175.2); T_outdoor_2 (TT140.5)
+Arta soil moisture,soil-moisture-10cm,air-temperature; relative-humidity; rainfall
+Cook Farm soil temperature,T_30cm,T_60cm; T_90cm
+Johnston Draw soil moisture,s_m_5,s_m_20; s_m_50
+CIM marine oxygen,DO [ml/l],Temp [°C]; Cond [mS/cm]
+Matschertal temperature,B1_T_raw,B3_T_raw; P2_T_raw

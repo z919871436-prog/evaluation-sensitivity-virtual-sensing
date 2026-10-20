@@ -1,0 +1,37 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite the associated paper and this software.",
+  "type": "software",
+  "title": "Testing evaluation sensitivity for future model choice in virtual sensing",
+  "authors": [
+    {
+      "family-names": "Zhao",
+      "given-names": "Gezhi",
+      "orcid": "https://orcid.org/0009-0000-2306-9914"
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "preferred-citation": {
+    "type": "unpublished",
+    "title": "Testing evaluation sensitivity for future model choice in virtual sensing",
+    "authors": [
+      {
+        "family-names": "Zhao",
+        "given-names": "Gezhi"
+      },
+      {
+        "family-names": "Tan",
+        "given-names": "Yi-Fei"
+      },
+      {
+        "family-names": "Abdul Karim",
+        "given-names": "Hezerul Bin"
+      },
+      {
+        "family-names": "Chia",
+        "given-names": "Ching King"
+      }
+    ],
+    "year": 2026
+  }
+}

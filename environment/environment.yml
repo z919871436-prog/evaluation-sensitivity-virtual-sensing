@@ -1,0 +1,15 @@
+name: virtual-sensing-reproduction
+dependencies:
+  - python=3.10.20
+  - pip
+  - pip:
+    - numpy==2.0.1
+    - pandas==2.3.3
+    - scipy==1.15.3
+    - scikit-learn==1.7.2
+    - torch==2.5.1
+    - matplotlib==3.10.8
+    - pillow==11.1.0
+    - psutil==7.2.2
+    - PyMuPDF==1.27.2.3
+    - threadpoolctl==3.6.0

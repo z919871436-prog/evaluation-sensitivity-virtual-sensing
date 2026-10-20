@@ -1,0 +1,4 @@
+model,winner_count
+Ridge,4
+RF,9
+LSTM,11

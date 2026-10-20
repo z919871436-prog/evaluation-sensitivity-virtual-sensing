@@ -1,0 +1,483 @@
+{
+  "F001": {
+    "target": "Appliances",
+    "predictors": [
+      "T1",
+      "RH_1",
+      "T2",
+      "RH_2",
+      "T3",
+      "RH_3"
+    ],
+    "numeric_predictors": [
+      "T1",
+      "RH_1",
+      "T2",
+      "RH_2",
+      "T3",
+      "RH_3"
+    ],
+    "nominal_seconds": 600.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F001_T01",
+    "domain": "Smart environment",
+    "name": "Appliances Energy Prediction",
+    "primary": true
+  },
+  "F002": {
+    "target": "CO2",
+    "predictors": [
+      "Temperature",
+      "Humidity",
+      "Light"
+    ],
+    "numeric_predictors": [
+      "Temperature",
+      "Humidity",
+      "Light"
+    ],
+    "nominal_seconds": 60.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F002_T01",
+    "domain": "Smart environment",
+    "name": "Occupancy Detection (environmental regression reuse)",
+    "primary": true
+  },
+  "F003": {
+    "target": "Temperature_Comedor_Sensor",
+    "predictors": [
+      "Humedad_Comedor_Sensor",
+      "Lighting_Comedor_Sensor",
+      "CO2_Comedor_Sensor",
+      "Temperature_Exterior_Sensor"
+    ],
+    "numeric_predictors": [
+      "Humedad_Comedor_Sensor",
+      "Lighting_Comedor_Sensor",
+      "CO2_Comedor_Sensor",
+      "Temperature_Exterior_Sensor"
+    ],
+    "nominal_seconds": 900.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F003_T01",
+    "domain": "Smart environment",
+    "name": "SML2010",
+    "primary": true
+  },
+  "F006": {
+    "target": "pm2.5",
+    "predictors": [
+      "DEWP",
+      "TEMP",
+      "PRES",
+      "cbwd"
+    ],
+    "numeric_predictors": [
+      "DEWP",
+      "TEMP",
+      "PRES"
+    ],
+    "nominal_seconds": 3600.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F006_T01",
+    "domain": "Environment",
+    "name": "Beijing air-quality provenance group (PM2.5 + Multi-Site)",
+    "primary": true
+  },
+  "F007": {
+    "target": "Zone 1 Power Consumption",
+    "predictors": [
+      "Temperature",
+      "Humidity",
+      "Wind Speed",
+      "general diffuse flows",
+      "diffuse flows"
+    ],
+    "numeric_predictors": [
+      "Temperature",
+      "Humidity",
+      "Wind Speed",
+      "general diffuse flows",
+      "diffuse flows"
+    ],
+    "nominal_seconds": 600.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F007_T01",
+    "domain": "Energy",
+    "name": "Power Consumption of Tetouan City",
+    "primary": true
+  },
+  "F010": {
+    "target": "Oil_temperature",
+    "predictors": [
+      "TP2",
+      "TP3",
+      "Motor_current",
+      "Reservoirs"
+    ],
+    "numeric_predictors": [
+      "TP2",
+      "TP3",
+      "Motor_current",
+      "Reservoirs"
+    ],
+    "nominal_seconds": 10.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F010_T01",
+    "domain": "Transportation / infrastructure",
+    "name": "MetroPT compressor group",
+    "primary": true
+  },
+  "F019": {
+    "target": "T (degC)",
+    "predictors": [
+      "p (mbar)",
+      "wv (m/s)",
+      "wd (deg)",
+      "SWDR (W/m²)",
+      "rain (mm)"
+    ],
+    "numeric_predictors": [
+      "p (mbar)",
+      "wv (m/s)",
+      "wd (deg)",
+      "SWDR (W/m²)",
+      "rain (mm)"
+    ],
+    "nominal_seconds": 600.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F019_T01",
+    "domain": "Environment",
+    "name": "MPI Jena weather-station family",
+    "primary": true
+  },
+  "F021": {
+    "target": "soil",
+    "predictors": [
+      "temp",
+      "solar",
+      "RH"
+    ],
+    "numeric_predictors": [
+      "temp",
+      "solar",
+      "RH"
+    ],
+    "nominal_seconds": 3600.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F021_T01",
+    "domain": "Agriculture / soil",
+    "name": "NOAA USCRN Hourly02 network",
+    "primary": true
+  },
+  "F023": {
+    "target": "temperature",
+    "predictors": [
+      "humidity"
+    ],
+    "numeric_predictors": [
+      "humidity"
+    ],
+    "nominal_seconds": 12.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F023_T01",
+    "domain": "Smart environment",
+    "name": "IDEAL Household Energy Dataset",
+    "primary": true
+  },
+  "F024": {
+    "target": "turbimax_turbidity_fnu",
+    "predictors": [
+      "scan_temperature_degc",
+      "cs2_flow_l_s"
+    ],
+    "numeric_predictors": [
+      "scan_temperature_degc",
+      "cs2_flow_l_s"
+    ],
+    "nominal_seconds": 120.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F024_T01",
+    "domain": "Water",
+    "name": "Eawag wastewater UV-vis campaign",
+    "primary": true
+  },
+  "F025": {
+    "target": "00400",
+    "predictors": [
+      "00010",
+      "00095",
+      "00300"
+    ],
+    "numeric_predictors": [
+      "00010",
+      "00095",
+      "00300"
+    ],
+    "nominal_seconds": 900.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F025_T02",
+    "domain": "Water",
+    "name": "USGS water-quality family: native Potomac sonde plus held Georgia derivative",
+    "primary": true
+  },
+  "F031": {
+    "target": "Power (kW)",
+    "predictors": [
+      "Wind speed (m/s)"
+    ],
+    "numeric_predictors": [
+      "Wind speed (m/s)"
+    ],
+    "nominal_seconds": 600.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F031_T01",
+    "domain": "Energy",
+    "name": "Cubico Kelmarsh / Penmanshiel SCADA",
+    "primary": true
+  },
+  "F037": {
+    "target": "KUM_META.t",
+    "predictors": [
+      "KUM_META.rh",
+      "KUM_META.p",
+      "KUM_META.ws"
+    ],
+    "numeric_predictors": [
+      "KUM_META.rh",
+      "KUM_META.p",
+      "KUM_META.ws"
+    ],
+    "nominal_seconds": 60.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F037_T01",
+    "domain": "Environment",
+    "name": "SmartSMEAR Physicum rooftop",
+    "primary": true
+  },
+  "F040": {
+    "target": "tdt1_vwc",
+    "predictors": [
+      "ta",
+      "pa",
+      "swin",
+      "rh"
+    ],
+    "numeric_predictors": [
+      "ta",
+      "pa",
+      "swin",
+      "rh"
+    ],
+    "nominal_seconds": 1800.0,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F040_T01",
+    "domain": "Agriculture / soil",
+    "name": "COSMOS-UK soil and meteorology",
+    "primary": true
+  },
+  "F049": {
+    "target": "Field_pH",
+    "predictors": [
+      "Water_Temperature (oC)",
+      "Conductivity_(µS/cm)"
+    ],
+    "numeric_predictors": [
+      "Water_Temperature (oC)",
+      "Conductivity_(µS/cm)"
+    ],
+    "nominal_seconds": 604800.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F049_T01",
+    "domain": "Water",
+    "name": "UKCEH Thames Initiative field water quality",
+    "primary": true
+  },
+  "F058": {
+    "target": "water_SOIL",
+    "predictors": [
+      "temp_SOIL",
+      "conduct_SOIL"
+    ],
+    "numeric_predictors": [
+      "temp_SOIL",
+      "conduct_SOIL"
+    ],
+    "nominal_seconds": 1200.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F058_T01",
+    "domain": "Agriculture / soil",
+    "name": "NAIADES Carouge soil sensors",
+    "primary": true
+  },
+  "F059": {
+    "target": "土壤温度",
+    "predictors": [
+      "空气温度",
+      "相对湿度"
+    ],
+    "numeric_predictors": [
+      "空气温度",
+      "相对湿度"
+    ],
+    "nominal_seconds": 1800.0,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "F059_T01",
+    "domain": "Agriculture / soil",
+    "name": "Horti-M3 Tomato greenhouse",
+    "primary": true
+  },
+  "N001": {
+    "target": "temperature",
+    "predictors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "numeric_predictors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "nominal_seconds": 20,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N001_T01",
+    "domain": "Smart environment",
+    "name": "Single Elder Home Monitoring",
+    "primary": true
+  },
+  "N003": {
+    "target": "T_out_SF_East (TT140.8)",
+    "predictors": [
+      "T_in_SF (TT140.6)",
+      "Solar_Flow_rate (FT110.1)",
+      "Solar_GTI_irradiation_1 (SS175.2)",
+      "T_outdoor_2 (TT140.5)"
+    ],
+    "numeric_predictors": [
+      "T_in_SF (TT140.6)",
+      "Solar_Flow_rate (FT110.1)",
+      "Solar_GTI_irradiation_1 (SS175.2)",
+      "T_outdoor_2 (TT140.5)"
+    ],
+    "nominal_seconds": 60,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N003_T01",
+    "domain": "Industrial / process",
+    "name": "Condat solar industrial process heat plant",
+    "primary": true
+  },
+  "N004": {
+    "target": "soil-moisture-10cm",
+    "predictors": [
+      "air-temperature",
+      "relative-humidity",
+      "rainfall"
+    ],
+    "numeric_predictors": [
+      "air-temperature",
+      "relative-humidity",
+      "rainfall"
+    ],
+    "nominal_seconds": 600,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N004_T01",
+    "domain": "Agriculture / soil",
+    "name": "Arta OpenHI monitoring network",
+    "primary": true
+  },
+  "N005": {
+    "target": "T_30cm",
+    "predictors": [
+      "T_60cm",
+      "T_90cm"
+    ],
+    "numeric_predictors": [
+      "T_60cm",
+      "T_90cm"
+    ],
+    "nominal_seconds": 3600,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N005_T01",
+    "domain": "Agriculture / soil",
+    "name": "Cook Agronomy Farm sensor network",
+    "primary": true
+  },
+  "N006": {
+    "target": "s_m_5",
+    "predictors": [
+      "s_m_20",
+      "s_m_50"
+    ],
+    "numeric_predictors": [
+      "s_m_20",
+      "s_m_50"
+    ],
+    "nominal_seconds": 3600,
+    "quality": "HIGH",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N006_T01",
+    "domain": "Agriculture / soil",
+    "name": "Johnston Draw / Reynolds Creek campaign",
+    "primary": true
+  },
+  "N007": {
+    "target": "DO [ml/l]",
+    "predictors": [
+      "Temp [°C]",
+      "Cond [mS/cm]"
+    ],
+    "numeric_predictors": [
+      "Temp [°C]",
+      "Cond [mS/cm]"
+    ],
+    "nominal_seconds": 600,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N007_T01",
+    "domain": "Water",
+    "name": "CIM-ECIMAT marine station",
+    "primary": true
+  },
+  "N008": {
+    "target": "B1_T_raw",
+    "predictors": [
+      "B3_T_raw",
+      "P2_T_raw"
+    ],
+    "numeric_predictors": [
+      "B3_T_raw",
+      "P2_T_raw"
+    ],
+    "nominal_seconds": 900,
+    "quality": "MEDIUM",
+    "calibration": "CALIBRATION-AVAILABLE",
+    "task_id": "N008_T01",
+    "domain": "Environment",
+    "name": "Matschertal Val Mazia microclimate campaign",
+    "primary": true
+  }
+}

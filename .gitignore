@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+/qa/
+/QA/
+/figures/
+/previews/
+/tables/
+/raw_data/
+/work/
+*.log
