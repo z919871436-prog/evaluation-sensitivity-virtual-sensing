@@ -13,5 +13,8 @@
   "license": "BSD-3-Clause",
   "version": "v1.1.0",
   "repository-code": "https://github.com/z919871436-prog/evaluation-sensitivity-virtual-sensing",
-  "abstract": "Evaluation sensitivity, held-out prediction, ordering, default regret and fixed five-class selection for virtual sensing. Includes nested tuning with early stopping, a cadence-capped short-window control, view ablation, post-score diagnostics and reconstruction of figures and statistics from derived inputs. Training was tested on synthetic data. Full independent retraining on 24 families has not been demonstrated. Raw measurements are excluded."
+  "abstract": "Evaluation sensitivity, held-out prediction, ordering, default regret and fixed five-class selection for virtual sensing. Includes nested tuning with early stopping, a cadence-capped short-window control, view ablation, post-score diagnostics and reconstruction of figures and statistics from derived inputs. Training was tested on synthetic data. Full independent retraining on 24 families has not been demonstrated. Raw measurements are excluded.",
+  "doi": "10.5281/zenodo.25431937",
+  "url": "https://github.com/z919871436-prog/evaluation-sensitivity-virtual-sensing/releases/tag/v1.1.0",
+  "date-released": "2026-12-19"
 }
