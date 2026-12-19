@@ -1,0 +1,13 @@
+metric,value
+mean_b2,0.09482188928637177
+mean_prr,0.09367836636259362
+mean_difference,0.0011435229237781637
+median_b2,0.024019780118841746
+median_prr,0.03515858471304982
+median_difference,0.0
+wins,6
+ties,8
+losses,10
+CI_low,-0.036060352236433155
+CI_high,0.04877083788094509
+choice_disagreement,16

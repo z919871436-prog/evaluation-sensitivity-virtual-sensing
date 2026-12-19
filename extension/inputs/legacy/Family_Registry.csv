@@ -1,0 +1,25 @@
+family_id,display_name,domain_group,target,predictors,source_url
+F001,Appliance energy,Built environment / energy,Appliances,T1; RH_1; T2; RH_2; T3; RH_3,https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
+F002,Occupancy CO₂,Built environment / energy,CO2,Temperature; Humidity; Light,https://archive.ics.uci.edu/dataset/357/occupancy+detection
+F003,SML indoor temperature,Built environment / energy,Temperature_Comedor_Sensor,Humedad_Comedor_Sensor; Lighting_Comedor_Sensor; CO2_Comedor_Sensor; Temperature_Exterior_Sensor,https://archive.ics.uci.edu/dataset/274/sml2010
+F006,Beijing PM₂.₅,Environment / agriculture,pm2.5,DEWP; TEMP; PRES; cbwd,https://archive.ics.uci.edu/dataset/381/beijing+pm2+5+data
+F007,Tetouan power,Built environment / energy,Zone 1 Power Consumption,Temperature; Humidity; Wind Speed; general diffuse flows; diffuse flows,https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city
+F010,MetroPT oil temperature,Transportation / infrastructure,Oil_temperature,TP2; TP3; Motor_current; Reservoirs,https://archive.ics.uci.edu/dataset/791/metropt+3+dataset
+F019,Jena temperature,Environment / agriculture,T (degC),p (mbar); wv (m/s); wd (deg); SWDR (W/m²); rain (mm),https://www.bgc-jena.mpg.de/wetter/weather_data.html
+F021,USCRN soil,Environment / agriculture,soil,temp; solar; RH,https://www.ncei.noaa.gov/access/crn/products.html
+F023,IDEAL temperature,Built environment / energy,temperature,humidity,https://doi.org/10.7488/ds/2836
+F024,Eawag turbidity,Water,turbimax_turbidity_fnu,scan_temperature_degc; cs2_flow_l_s,https://doi.org/10.25678/000D3C
+F025,Potomac water pH,Water,400,00010; 00095; 00300,https://waterservices.usgs.gov/nwis/iv/
+F031,Wind-farm SCADA,Built environment / energy,Power (kW),Wind speed (m/s),https://zenodo.org/records/16807551
+F037,SmartSMEAR temperature,Environment / agriculture,KUM_META.t,KUM_META.rh; KUM_META.p; KUM_META.ws,https://smear.avaa.csc.fi/
+F040,COSMOS-UK soil moisture,Environment / agriculture,tdt1_vwc,ta; pa; swin; rh,https://doi.org/10.5285/dde10e2b-ee1a-4b2b-a247-176db2f7bb31
+F049,Thames water pH,Water,Field_pH,Water_Temperature (oC); Conductivity_(µS/cm),https://doi.org/10.5285/703af27b-ce8c-44e0-ac20-b46e391a64ef
+F058,Carouge soil moisture,Environment / agriculture,water_SOIL,temp_SOIL; conduct_SOIL,https://zenodo.org/records/7875006
+F059,Tomato soil temperature,Environment / agriculture,土壤温度,空气温度; 相对湿度,https://zenodo.org/records/17217565
+N001,Elder-home temperature,Built environment / energy,temperature,MOX1; MOX2; MOX3; MOX4,https://archive.ics.uci.edu/dataset/799/single+elder+home+monitoring+gas+and+position
+N003,Condat solar temperature,Industrial / process,T_out_SF_East (TT140.8),T_in_SF (TT140.6); Solar_Flow_rate (FT110.1); Solar_GTI_irradiation_1 (SS175.2); T_outdoor_2 (TT140.5),https://zenodo.org/records/18800051
+N004,Arta soil moisture,Environment / agriculture,soil-moisture-10cm,air-temperature; relative-humidity; rainfall,https://zenodo.org/records/21703750
+N005,Cook Farm soil temperature,Environment / agriculture,T_30cm,T_60cm; T_90cm,https://agdatacommons.nal.usda.gov/articles/dataset/24852273
+N006,Johnston Draw soil moisture,Environment / agriculture,s_m_5,s_m_20; s_m_50,https://agdatacommons.nal.usda.gov/articles/dataset/25233283
+N007,CIM marine oxygen,Water,DO [ml/l],Temp [°C]; Cond [mS/cm],https://doi.pangaea.de/10.1594/PANGAEA.989649
+N008,Matschertal temperature,Environment / agriculture,B1_T_raw,B3_T_raw; P2_T_raw,https://doi.pangaea.de/10.1594/PANGAEA.964700

@@ -1,0 +1,26 @@
+{
+  "families": 24,
+  "matched": 23,
+  "comparative": [
+    "Ridge",
+    "RF",
+    "LSTM"
+  ],
+  "additional": [
+    "HGB",
+    "MLP"
+  ],
+  "access": [
+    "R/C/P",
+    "choices",
+    "all-H refit",
+    "F prediction",
+    "F scoring"
+  ],
+  "ablation": 0,
+  "tuned": 11232,
+  "adapted": 572,
+  "unchanged": 13,
+  "changed": 11,
+  "source": "Original study design and M37 completion reports. All extensions reuse the earlier future blocks."
+}

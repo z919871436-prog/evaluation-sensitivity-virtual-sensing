@@ -1,3 +1,5 @@
+> Historical v1.0.0 scope. See the [current guide](../README.md) for the extension and its separate checks.
+
 # Reproduction sequence and limitations
 
 1. Acquire exact source releases using the registry; verify selected-file and task-view identities. Build task views with the acquisition adapters. Sources requiring authorization remain subject to provider rules.

@@ -1,0 +1,21 @@
+model,candidate_id,parameters_json,seeds,fixed_parameters_authority
+Ridge,G1,"{""alpha"": 0.01}",[0],original models.py; see E1 protocol
+Ridge,G2,"{""alpha"": 0.1}",[0],original models.py; see E1 protocol
+Ridge,G3,"{""alpha"": 1.0}",[0],original models.py; see E1 protocol
+Ridge,G4,"{""alpha"": 10.0}",[0],original models.py; see E1 protocol
+RF,G1,"{""max_depth"": 8, ""min_samples_leaf"": 5}","[101, 203, 307]",original models.py; see E1 protocol
+RF,G2,"{""max_depth"": 12, ""min_samples_leaf"": 5}","[101, 203, 307]",original models.py; see E1 protocol
+RF,G3,"{""max_depth"": 12, ""min_samples_leaf"": 20}","[101, 203, 307]",original models.py; see E1 protocol
+RF,G4,"{""max_depth"": 20, ""min_samples_leaf"": 20}","[101, 203, 307]",original models.py; see E1 protocol
+HGB,G1,"{""early_stopping"": false, ""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 15}","[101, 203, 307]",original models.py; see E1 protocol
+HGB,G2,"{""early_stopping"": false, ""learning_rate"": 0.05, ""max_iter"": 300, ""max_leaf_nodes"": 31}","[101, 203, 307]",original models.py; see E1 protocol
+HGB,G3,"{""early_stopping"": false, ""learning_rate"": 0.1, ""max_iter"": 100, ""max_leaf_nodes"": 31}","[101, 203, 307]",original models.py; see E1 protocol
+HGB,G4,"{""early_stopping"": false, ""learning_rate"": 0.1, ""max_iter"": 300, ""max_leaf_nodes"": 15}","[101, 203, 307]",original models.py; see E1 protocol
+MLP,G1,"{""learning_rate"": 0.0003, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0}","[101, 203, 307]",original models.py; see E1 protocol
+MLP,G2,"{""learning_rate"": 0.0003, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0.0001}","[101, 203, 307]",original models.py; see E1 protocol
+MLP,G3,"{""learning_rate"": 0.001, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0}","[101, 203, 307]",original models.py; see E1 protocol
+MLP,G4,"{""learning_rate"": 0.001, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0.0001}","[101, 203, 307]",original models.py; see E1 protocol
+LSTM,G1,"{""learning_rate"": 0.0003, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0}","[101, 203, 307]",original models.py; see E1 protocol
+LSTM,G2,"{""learning_rate"": 0.0003, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0.0001}","[101, 203, 307]",original models.py; see E1 protocol
+LSTM,G3,"{""learning_rate"": 0.001, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0}","[101, 203, 307]",original models.py; see E1 protocol
+LSTM,G4,"{""learning_rate"": 0.001, ""max_epochs"": 100, ""patience"": 10, ""weight_decay"": 0.0001}","[101, 203, 307]",original models.py; see E1 protocol

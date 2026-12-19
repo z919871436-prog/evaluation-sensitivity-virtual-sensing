@@ -1,0 +1,70 @@
+{
+  "Ridge": {
+    "model": "Ridge",
+    "seeds": [
+      0
+    ],
+    "frozen_models_sha256": "e7dd9e7ffca62397b6aee40e2728ec8e4294dc3d711a581e15266390bb5b4001",
+    "preprocessing": "unique-support ddof0 numeric; sorted categories unknown=all-zero; train-endpoint target scaling; float64 input; original neural float32",
+    "core_sha256": "8190684a7f57b3b320762228369a54fb2c5740a8171449a7c1dbebc7db147fa4",
+    "W": 4,
+    "early_stopping": false,
+    "tuning": false
+  },
+  "RF": {
+    "model": "RF",
+    "seeds": [
+      101,
+      203,
+      307
+    ],
+    "frozen_models_sha256": "e7dd9e7ffca62397b6aee40e2728ec8e4294dc3d711a581e15266390bb5b4001",
+    "preprocessing": "unique-support ddof0 numeric; sorted categories unknown=all-zero; train-endpoint target scaling; float64 input; original neural float32",
+    "core_sha256": "8190684a7f57b3b320762228369a54fb2c5740a8171449a7c1dbebc7db147fa4",
+    "W": 4,
+    "early_stopping": false,
+    "tuning": false
+  },
+  "HGB": {
+    "model": "HGB",
+    "seeds": [
+      101,
+      203,
+      307
+    ],
+    "frozen_models_sha256": "e7dd9e7ffca62397b6aee40e2728ec8e4294dc3d711a581e15266390bb5b4001",
+    "preprocessing": "unique-support ddof0 numeric; sorted categories unknown=all-zero; train-endpoint target scaling; float64 input; original neural float32",
+    "core_sha256": "8190684a7f57b3b320762228369a54fb2c5740a8171449a7c1dbebc7db147fa4",
+    "W": 4,
+    "early_stopping": false,
+    "tuning": false
+  },
+  "MLP": {
+    "model": "MLP",
+    "seeds": [
+      101,
+      203,
+      307
+    ],
+    "frozen_models_sha256": "e7dd9e7ffca62397b6aee40e2728ec8e4294dc3d711a581e15266390bb5b4001",
+    "preprocessing": "unique-support ddof0 numeric; sorted categories unknown=all-zero; train-endpoint target scaling; float64 input; original neural float32",
+    "core_sha256": "8190684a7f57b3b320762228369a54fb2c5740a8171449a7c1dbebc7db147fa4",
+    "W": 4,
+    "early_stopping": false,
+    "tuning": false
+  },
+  "LSTM": {
+    "model": "LSTM",
+    "seeds": [
+      101,
+      203,
+      307
+    ],
+    "frozen_models_sha256": "e7dd9e7ffca62397b6aee40e2728ec8e4294dc3d711a581e15266390bb5b4001",
+    "preprocessing": "unique-support ddof0 numeric; sorted categories unknown=all-zero; train-endpoint target scaling; float64 input; original neural float32",
+    "core_sha256": "8190684a7f57b3b320762228369a54fb2c5740a8171449a7c1dbebc7db147fa4",
+    "W": 4,
+    "early_stopping": false,
+    "tuning": false
+  }
+}

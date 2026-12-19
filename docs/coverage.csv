@@ -1,0 +1,109 @@
+object,step,original,entry,inputs,outputs,verification
+Three-class comparison,window support and losses,original evaluation,src/original/prepare.py + runner.py + aggregate_and_verify.py,task views,partition and family contrasts,archival code and aggregate tables
+Held-out prediction and defaults,LOFO and ordering,original evaluation,src/original/run_m04b.py + run_m05.py,family contrasts,prediction and regret,archive and supplied summaries
+Fixed five classes,"eligibility, seed losses, PRR",original actionability,src/actionability/ and extension/train.py,task views,validation and future losses,synthetic fixed branch and saved losses
+E1,"nested grid, stopping, refit, prediction","campaign, broker, worker, fit_controller",extension/train.py,task views,"epochs, choices, predictions and scores",synthetic parity and saved results
+E2,cadence window and fixed endpoints,"campaign, broker, model_ops",extension/train.py,task views and fixed fits,"spans, choices and scores","change, W=1, reuse"
+E3,fixed validation matrices and argmins,e3 and protocol_rules,extension/train.py + reproduce.py + check.py,fixed losses,"RCP, CP, B2, B3",synthetic and saved comparisons
+mean_X_distance,post-score diagnostics,e3.py,extension/stage_views.py + diagnostics.py,task views,mean_X_distance,synthetic + local post-score verification of registered task views
+Y_KS,post-score diagnostics,e3.py,extension/stage_views.py + diagnostics.py,task views,Y_KS,synthetic + local post-score verification of registered task views
+mean_error_change_over_Q,post-score diagnostics,e3.py,extension/diagnostics.py,validation and future MAEs,mean_error_change_over_Q,saved aggregation + synthetic
+C_F_rank_discordance,post-score diagnostics,e3.py,extension/diagnostics.py,validation and future MAEs,C_F_rank_discordance,saved aggregation + synthetic
+view_rank_discordance,post-score diagnostics,e3.py,extension/diagnostics.py,validation and future MAEs,view_rank_discordance,saved aggregation + synthetic
+R_support_overlap,post-score diagnostics,e3.py,extension/stage_views.py + diagnostics.py,task views,R_support_overlap,synthetic + local post-score verification of registered task views
+M33_older_minus_recent,post-score diagnostics,e3.py and matched-policy aggregation,extension/matched.py + diagnostics.py,native MAEs,M33_older_minus_recent,arm selection on generated IDs and aggregate of 1872 saved MAEs
+Uncertainty,paired families and own tails,saved loss analysis,extension/reproduce.py + check.py,derived CSVs,"paired, marginal and domain summaries, influence, associations",full stored reconstruction
+Fig1,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,Fig1 SVG/PDF/PNG,re-render against v1.8
+Fig2,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,Fig2 SVG/PDF/PNG,re-render against v1.8
+Fig3,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,Fig3 SVG/PDF/PNG,re-render against v1.8
+Fig4,publication display,original plotting,scripts/render_all_figures.py via extension/display.py,source_data/Source_Data_CSV,Fig4 SVG/PDF/PNG,re-render against v1.8
+Fig5,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,Fig5 SVG/PDF/PNG,re-render against v1.8
+Fig6,publication display,original plotting,scripts/render_all_figures.py via extension/display.py,source_data/Source_Data_CSV,Fig6 SVG/PDF/PNG,re-render against v1.8
+Fig7,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,Fig7 SVG/PDF/PNG,re-render against v1.8
+SuppFig1,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,SuppFig1 SVG/PDF/PNG,re-render against v1.8
+SuppFig2,publication display,original plotting,scripts/render_all_figures.py via extension/display.py,source_data/Source_Data_CSV,SuppFig2 SVG/PDF/PNG,re-render against v1.8
+SuppFig3,publication display,v1.8 presentation,extension/render.py,extension/inputs + rebuilt,SuppFig3 SVG/PDF/PNG,re-render against v1.8
+SuppFig4,publication display,original plotting,scripts/render_all_figures.py via extension/display.py,source_data/Source_Data_CSV,SuppFig4 SVG/PDF/PNG,re-render against v1.8
+Supplementary Table 1,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 2,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 3,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 4,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 5,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 6,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 7,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 8,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 9,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 10,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 11,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 12,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 13,numerical rows,original table manifest,extension/display.py,source_data/Source_Data_CSV and config/task_registry.csv,Tables1-13.md,cell comparison with review copy
+Supplementary Table 14,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 15,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 16,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 17,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 18,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 19,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 20,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 21,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 22,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 23,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Supplementary Table 24,numerical rows,extension tables,extension/tables.py,aggregate CSV,Markdown,"source values, not Word layout"
+Source Data / choices.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,choices.csv,extension/reference/choices.csv,identical source bytes
+Source Data / correlations.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,correlations.csv,extension/reference/correlations.csv,identical source bytes
+Source Data / Details/design.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/design.csv,extension/inputs/design.csv,identical source bytes
+Source Data / Details/diagnostics.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/diagnostics.csv,extension/inputs/diagnostics.csv,identical source bytes
+Source Data / Details/disagreements.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/disagreements.csv,extension/inputs/disagreements.csv,identical source bytes
+Source Data / Details/distances.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/distances.csv,extension/inputs/distances.csv,identical source bytes
+Source Data / Details/E1.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E1.csv,extension/inputs/E1.csv,identical source bytes
+Source Data / Details/E1_domains.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E1_domains.csv,extension/inputs/E1_domains.csv,identical source bytes
+Source Data / Details/E2.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E2.csv,extension/inputs/E2.csv,identical source bytes
+Source Data / Details/E2_domains.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E2_domains.csv,extension/inputs/E2_domains.csv,identical source bytes
+Source Data / Details/E2_short_domains.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E2_short_domains.csv,extension/inputs/E2_short_domains.csv,identical source bytes
+Source Data / Details/E3_domains.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/E3_domains.csv,extension/inputs/E3_domains.csv,identical source bytes
+Source Data / Details/endpoints.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/endpoints.csv,extension/inputs/endpoints.csv,identical source bytes
+Source Data / Details/fixed.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/fixed.csv,extension/inputs/fixed.csv + source_data/Source_Data_CSV/Table_S15_1.csv,identical source bytes
+Source Data / Details/M04B_PRIMARY_METRICS.csv,input crosswalk,article source data,src/original/run_m04b.py (historical),Details/M04B_PRIMARY_METRICS.csv,extension/inputs/M04B_PRIMARY_METRICS.csv,identical source bytes
+Source Data / Details/overlap.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/overlap.csv,extension/inputs/overlap.csv,identical source bytes
+Source Data / Details/rank_changes.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/rank_changes.csv,extension/inputs/rank_changes.csv,identical source bytes
+Source Data / Details/views.csv,input crosswalk,article source data,extension/diagnostics.py + check.py + reproduce.py,Details/views.csv,extension/inputs/views.csv,identical source bytes
+Source Data / E1_gap.csv,input crosswalk,article source data,extension/display.py + tables.py,E1_gap.csv,extension/inputs/E1_gap.csv,identical source bytes
+Source Data / E1_validation.csv,input crosswalk,article source data,extension/check.py,E1_validation.csv,extension/inputs/E1_validation.csv,"936 rows, scientific columns retained, local job proofs omitted"
+Source Data / E2_span.csv,input crosswalk,article source data,extension/display.py + tables.py,E2_span.csv,extension/inputs/E2_span.csv,identical source bytes
+Source Data / E3_identity.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,E3_identity.csv,extension/inputs/E3_identity.csv,identical source bytes
+Source Data / family.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,family.csv,extension/reference/family.csv,identical source bytes
+Source Data / Fig1_design.json,input crosswalk,article source data,extension/render.py,Fig1_design.json,extension/inputs/design_figure.json,identical source bytes
+Source Data / fig7_points.csv,input crosswalk,article source data,extension/render.py,fig7_points.csv,extension/reference/fig7_points.csv,identical source bytes
+Source Data / Grid.csv,input crosswalk,article source data,extension/display.py + tables.py,Grid.csv,extension/design/grid.csv,identical source bytes
+Source Data / influence.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,influence.csv,extension/reference/influence.csv,identical source bytes
+Source Data / input_map.csv,input crosswalk,article source data,documentation and original data index,input_map.csv,docs/coverage.csv,internal lineage retained privately
+Source Data / intervals.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,intervals.csv,extension/reference/intervals.csv,identical source bytes
+Source Data / Original/NC_SUPPLEMENTARY_DATA_LEGENDS.md,input crosswalk,article source data,documentation and original data index,Original/NC_SUPPLEMENTARY_DATA_LEGENDS.md,source_data/Source_Data_CSV/table_manifest.json,table index replaces old legend file
+Source Data / Original/Source_Data.zip,input crosswalk,article source data,documentation and original data index,Original/Source_Data.zip,source_data/Source_Data_CSV/,"original presentation CSVs, no duplicate workbook"
+Source Data / Original/Supplementary_Data_1-34.zip,input crosswalk,article source data,documentation and original data index,Original/Supplementary_Data_1-34.zip,source_data/Source_Data_CSV/,"original table CSVs, no duplicate workbook"
+Source Data / Original_CSV/Family_Registry.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/Family_Registry.csv,extension/inputs/legacy/Family_Registry.csv + source_data/Source_Data_CSV/Family_Registry.csv,identical source bytes
+Source Data / Original_CSV/SourceData_ExtendedDataFig1.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_ExtendedDataFig1.csv,extension/inputs/legacy/SourceData_ExtendedDataFig1.csv + source_data/Source_Data_CSV/SourceData_ExtendedDataFig1.csv,identical source bytes
+Source Data / Original_CSV/SourceData_ExtendedDataFig1_magnitude.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_ExtendedDataFig1_magnitude.csv,extension/inputs/legacy/SourceData_ExtendedDataFig1_magnitude.csv + source_data/Source_Data_CSV/SourceData_ExtendedDataFig1_magnitude.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig2.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig2.csv,extension/inputs/legacy/SourceData_Fig2.csv + source_data/Source_Data_CSV/SourceData_Fig2.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig2_magnitude.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig2_magnitude.csv,extension/inputs/legacy/SourceData_Fig2_magnitude.csv + source_data/Source_Data_CSV/SourceData_Fig2_magnitude.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig3.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig3.csv,extension/inputs/legacy/SourceData_Fig3.csv + source_data/Source_Data_CSV/SourceData_Fig3.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig3_correlation.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig3_correlation.csv,extension/inputs/legacy/SourceData_Fig3_correlation.csv + source_data/Source_Data_CSV/SourceData_Fig3_correlation.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig3_summary.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig3_summary.csv,extension/inputs/legacy/SourceData_Fig3_summary.csv + source_data/Source_Data_CSV/SourceData_Fig3_summary.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig4.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig4.csv,source_data/Source_Data_CSV/SourceData_Fig4.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig4_counts.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig4_counts.csv,source_data/Source_Data_CSV/SourceData_Fig4_counts.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig4_regrets.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig4_regrets.csv,source_data/Source_Data_CSV/SourceData_Fig4_regrets.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig4_summary.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig4_summary.csv,source_data/Source_Data_CSV/SourceData_Fig4_summary.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig4_winners.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig4_winners.csv,source_data/Source_Data_CSV/SourceData_Fig4_winners.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig5.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig5.csv,extension/inputs/legacy/SourceData_Fig5.csv + source_data/Source_Data_CSV/SourceData_Fig5.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig5_summary.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig5_summary.csv,extension/inputs/legacy/SourceData_Fig5_summary.csv + source_data/Source_Data_CSV/SourceData_Fig5_summary.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig6.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig6.csv,source_data/Source_Data_CSV/SourceData_Fig6.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig6_domain_omissions.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig6_domain_omissions.csv,source_data/Source_Data_CSV/SourceData_Fig6_domain_omissions.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig6_domains.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig6_domains.csv,source_data/Source_Data_CSV/SourceData_Fig6_domains.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig6_F025.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig6_F025.csv,source_data/Source_Data_CSV/SourceData_Fig6_F025.csv,identical source bytes
+Source Data / Original_CSV/SourceData_Fig6_summary.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_Fig6_summary.csv,source_data/Source_Data_CSV/SourceData_Fig6_summary.csv,identical source bytes
+Source Data / Original_CSV/SourceData_SupplementaryFig1.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_SupplementaryFig1.csv,source_data/Source_Data_CSV/SourceData_SupplementaryFig1.csv,identical source bytes
+Source Data / Original_CSV/SourceData_SupplementaryFig2.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_SupplementaryFig2.csv,extension/inputs/legacy/SourceData_SupplementaryFig2.csv + source_data/Source_Data_CSV/SourceData_SupplementaryFig2.csv,identical source bytes
+Source Data / Original_CSV/SourceData_SupplementaryFig3.csv,input crosswalk,article source data,extension/render.py + display.py,Original_CSV/SourceData_SupplementaryFig3.csv,source_data/Source_Data_CSV/SourceData_SupplementaryFig3.csv,identical source bytes
+Source Data / own_tail_differences.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,own_tail_differences.csv,extension/reference/own_tail_differences.csv,identical source bytes
+Source Data / README.md,input crosswalk,article source data,documentation and original data index,README.md,docs/coverage.csv,superseded crosswalk
+Source Data / tails.csv,input crosswalk,article source data,extension/reproduce.py + tables.py,tails.csv,extension/reference/tails.csv,identical source bytes
+Source Data / task_registry.csv,input crosswalk,article source data,extension/display.py + tables.py,task_registry.csv,config/task_registry.csv,identical source bytes

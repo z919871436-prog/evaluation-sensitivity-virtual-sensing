@@ -9,7 +9,7 @@
   ],
   "license": "BSD-3-Clause",
   "access_right": "open",
-  "description": "Software for evaluation-protocol sensitivity, held-out sensitivity prediction, model ordering, default regret and fixed future-model-choice analyses in virtual sensing. Includes preparation and evaluation code, selectors, statistical summaries, aggregate figure/table inputs and reproduction scripts. Full clean-environment raw-to-result reproduction has not been demonstrated. Raw measurements are not included.",
+  "description": "Evaluation sensitivity, held-out prediction, ordering, default regret and fixed five-class selection for virtual sensing. Includes nested tuning with early stopping, a cadence-capped short-window control, view ablation, post-score diagnostics and reconstruction of figures and statistics from derived inputs. Training was tested on synthetic data. Full independent retraining on 24 families has not been demonstrated. Raw measurements are excluded.",
   "keywords": [
     "virtual sensing",
     "model evaluation",
@@ -18,5 +18,6 @@
     "evaluation sensitivity",
     "machine learning",
     "sensor reconstruction"
-  ]
+  ],
+  "version": "v1.1.0"
 }

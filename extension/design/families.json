@@ -1,0 +1,795 @@
+[
+  {
+    "family": "F001",
+    "task": "F001_T01",
+    "target": "Appliances",
+    "predictors": [
+      "T1",
+      "RH_1",
+      "T2",
+      "RH_2",
+      "T3",
+      "RH_3"
+    ],
+    "numeric_predictors": [
+      "T1",
+      "RH_1",
+      "T2",
+      "RH_2",
+      "T3",
+      "RH_3"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 15813,
+    "Q": 60.0,
+    "F_hash": "0df6865f766c12be938e63486af0bcba4210a502b8dc6e201c507324bb0d448b",
+    "endpoint_hashes": {
+      "R": "f41bcaeafd6e92a366c01f2d85f31d963949535e79a41bb3a860c7e6ca5db0d6",
+      "R_valid": "af6daa26ed691fe45321e3fc8eee6e5e677d426bb93e47e9287670be6bd6bd4c",
+      "C": "9cf3746971eff592445bd86566f7115616cdd6afb4d9595acdcd6c2d5d097a84",
+      "C_valid": "f29d5c3e2d885c552343c867d26b5d2e50a5721897d2d02255803d493bfa5805",
+      "P": "024ccbdee779a031354d0618c357d4ac0e3c135a264e55a1fd9361a9cbe7b5a0",
+      "P_valid": "f29d5c3e2d885c552343c867d26b5d2e50a5721897d2d02255803d493bfa5805",
+      "H": "94f4a7a659608d5b93c4473903d4e869da9f8938bffb4d74af251d0d0ef89522"
+    },
+    "source_sha256": "32b46e41615bf6d69180a3a4107fe629f8f52d91d1a710f9596f6295e8ff6251"
+  },
+  {
+    "family": "F002",
+    "task": "F002_T01",
+    "target": "CO2",
+    "predictors": [
+      "Temperature",
+      "Humidity",
+      "Light"
+    ],
+    "numeric_predictors": [
+      "Temperature",
+      "Humidity",
+      "Light"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 60.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 129,
+    "F_START": 16473,
+    "Q": 121.0,
+    "F_hash": "325d3f0216b83d535db1d7cfb395315b14bf64b43ddbe9d1f3e8ef98ae6787a3",
+    "endpoint_hashes": {
+      "R": "f83a3bbc354bdc21ee528de73fed8794ccfbca533e8bfc30db8c1916e429b309",
+      "R_valid": "4bd85ce600c0c4814cca44fd3070b5f77137c0000297c9716c33dcb786b713b8",
+      "C": "311044558474d9a582261f04b3d399f1387651585e5c2b104e58dd5843aacc11",
+      "C_valid": "90ef12f4feaf32198b3d954f62331110de954e85b9c5415c0ff822460ad8ef55",
+      "P": "9e84ff77a260b41f035fe465941baa8238133ab704ed5fa787a85d51a76b933c",
+      "P_valid": "90ef12f4feaf32198b3d954f62331110de954e85b9c5415c0ff822460ad8ef55",
+      "H": "6490865b3db633b1ed8ff4f7924f56762390a1e119781bf74ddce342ae6e065f"
+    },
+    "source_sha256": "f51d032b1fa819a760b3f43431bcd76a804af2e089881a4b37d4b79fddf12a78"
+  },
+  {
+    "family": "F003",
+    "task": "F003_T01",
+    "target": "Temperature_Comedor_Sensor",
+    "predictors": [
+      "Humedad_Comedor_Sensor",
+      "Lighting_Comedor_Sensor",
+      "CO2_Comedor_Sensor",
+      "Temperature_Exterior_Sensor"
+    ],
+    "numeric_predictors": [
+      "Humedad_Comedor_Sensor",
+      "Lighting_Comedor_Sensor",
+      "CO2_Comedor_Sensor",
+      "Temperature_Exterior_Sensor"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 900.0,
+    "W_E1": 4,
+    "W_E2": 3,
+    "H_START": 128,
+    "F_START": 3335,
+    "Q": 3.6129999999999995,
+    "F_hash": "9ed666c5541ab0c6ae7a41901bcbb7b077861e2531df4d34ab36fc2474fda486",
+    "endpoint_hashes": {
+      "R": "ce5ed7216451cb14c25d794bb365ca0da821c38dcd484eca7cccb76fdc9fb2f9",
+      "R_valid": "1d7fd83d29954bf6963eb32eaa11428cd60815a9e5e567b36397556f8c10d84e",
+      "C": "b21ff9722f60d69ac484e7dd64ef8d7986d432ed5c0dc27d910600751b80fcba",
+      "C_valid": "a5ab0c9ec221a38d650ff52e9b3fae9f0401f7ae2b1d78fd6baa21039a6a1af5",
+      "P": "f8861dd4365bfb32e15d3745834664de8439c391a9ca12c100258b141056fb9e",
+      "P_valid": "a5ab0c9ec221a38d650ff52e9b3fae9f0401f7ae2b1d78fd6baa21039a6a1af5",
+      "H": "16c36f099d5bb967896caf68947e93e8a0101716078b5dd38803e721b162b11e"
+    },
+    "source_sha256": "9303e87c38e8cf443b0adf1016893a7342ccda297a84f4a154677d22d05cdc1f"
+  },
+  {
+    "family": "F006",
+    "task": "F006_T01",
+    "target": "pm2.5",
+    "predictors": [
+      "DEWP",
+      "TEMP",
+      "PRES",
+      "cbwd"
+    ],
+    "numeric_predictors": [
+      "DEWP",
+      "TEMP",
+      "PRES"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 3600.0,
+    "W_E1": 4,
+    "W_E2": 1,
+    "H_START": 152,
+    "F_START": 35089,
+    "Q": 67.5,
+    "F_hash": "892623ee90d004e25280462e3d896f1d033a180d29bb504c16b92ca1db92357d",
+    "endpoint_hashes": {
+      "R": "a872bfbe2f2989d2941d71e7455ad1751a58dca949a83d4b8eea2f79ae5b8ee8",
+      "R_valid": "7049135d226a59f8ed333924cdbac5a38f4a881cd4f61920ee048560deb77798",
+      "C": "99b667a299027d2509a73741133d70802890e752a0f00e5577f6c99244957082",
+      "C_valid": "87299e65b721a9a6feb5a2e4475834bc4ea99496d8fb172e08f2439a0deeaab6",
+      "P": "7c0a407ce3cbb1fca66799bf15f23177d1b047984da777d3ce4ed677f98ae41c",
+      "P_valid": "87299e65b721a9a6feb5a2e4475834bc4ea99496d8fb172e08f2439a0deeaab6",
+      "H": "739731a980a11ffc76cbe2f3b84a31eaa32b87061d2a0da51aefd0b53ded03c0"
+    },
+    "source_sha256": "4dc49b7f5fbc9a1239ed1a6371c5284116ec9590d9decd879697dae31bbbebd5"
+  },
+  {
+    "family": "F007",
+    "task": "F007_T01",
+    "target": "Zone 1 Power Consumption",
+    "predictors": [
+      "Temperature",
+      "Humidity",
+      "Wind Speed",
+      "general diffuse flows",
+      "diffuse flows"
+    ],
+    "numeric_predictors": [
+      "Temperature",
+      "Humidity",
+      "Wind Speed",
+      "general diffuse flows",
+      "diffuse flows"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 41958,
+    "Q": 8605.063295,
+    "F_hash": "f5afedcb014daf8718bf07c11989532a293b9ab93d73bd4ad14483a15a0ad6ba",
+    "endpoint_hashes": {
+      "R": "5871e8957390be20a898ca313d2721a4d6024bd4fabd246a1c12b4a0b452a87f",
+      "R_valid": "8f9ad173da19db74cf6321b1d0250010458da3b11b9e8ebd82826149b7a77c6e",
+      "C": "f7d2da31e9d64d9f17368981804a463a68421af797a8e366aaecdb0c42d89ef8",
+      "C_valid": "9b2e0bd817c9ece32c0c9021e69aed22c06ac19be136fd7a2b8d84e8b69a1c0a",
+      "P": "223e4d2e7312679d5e90d54f046018bde4bfbb30f14bb8dcd11a653203826015",
+      "P_valid": "9b2e0bd817c9ece32c0c9021e69aed22c06ac19be136fd7a2b8d84e8b69a1c0a",
+      "H": "165b853055ea51c636a2c7b006f2dca9e44f5b0fc25a86cf3e2359c81c44f330"
+    },
+    "source_sha256": "23938a1b251953c24dc371d75f0dc25779a01a1509defc9b75c9d0048cf9e0d5"
+  },
+  {
+    "family": "F010",
+    "task": "F010_T01",
+    "target": "Oil_temperature",
+    "predictors": [
+      "TP2",
+      "TP3",
+      "Motor_current",
+      "Reservoirs"
+    ],
+    "numeric_predictors": [
+      "TP2",
+      "TP3",
+      "Motor_current",
+      "Reservoirs"
+    ],
+    "domain": "Transportation / infrastructure",
+    "cadence_seconds": 10.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 130,
+    "F_START": 1213584,
+    "Q": 1.86249999999999,
+    "F_hash": "25a603f5479cd91cb163f8eb1abebe06d54ebec3e0c11c0c3bbd42ad39b25954",
+    "endpoint_hashes": {
+      "R": "3e3676e5083e1df4739a98eeafb9771d3cff42d3a6303be92eacfa4e3366e981",
+      "R_valid": "fe5e503a9b0888ed9208aa242556094b4e2c906dbac08087e26aa423a2a44cc6",
+      "C": "829905b1037ebe3596ba98e645649fc1eb0f6a47817b8b1d5b1510d3031bd827",
+      "C_valid": "6987c02175d702773af8e7d1112dc6727c9053f9a865a3131fe1f270896ff63a",
+      "P": "79335e6cf64368de9ea70cb9cf9275ab0ddf402a18b32ee60105c4080bb8af3e",
+      "P_valid": "6987c02175d702773af8e7d1112dc6727c9053f9a865a3131fe1f270896ff63a",
+      "H": "98a1d86580f8c46d8a22ac16798c2a28064571255ee251aa230d7aa20d82d0ec"
+    },
+    "source_sha256": "e296ce8cfbb8cf4f045c8ee2642828d5610578a812c71a684f47c179387f24b5"
+  },
+  {
+    "family": "F019",
+    "task": "F019_T01",
+    "target": "T (degC)",
+    "predictors": [
+      "p (mbar)",
+      "wv (m/s)",
+      "wd (deg)",
+      "SWDR (W/m²)",
+      "rain (mm)"
+    ],
+    "numeric_predictors": [
+      "p (mbar)",
+      "wv (m/s)",
+      "wd (deg)",
+      "SWDR (W/m²)",
+      "rain (mm)"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 20874,
+    "Q": 1.424999999999999,
+    "F_hash": "80e2b3d64a31fc7cbb98f1fb726de63ae1e3f8b33e7182eaadda8d9078198563",
+    "endpoint_hashes": {
+      "R": "8022d6bafcf526cabf6cf24b76e2a33d5c9899076923eb150c91808de39b09d5",
+      "R_valid": "53dc5637feb85f29e0cf2a6a0b0620cd6a2abc2b53573771be403946e611525d",
+      "C": "122212ee28ac3230bc64c1c38d19e9efeace8e31f2ab81d2f71fda3301718442",
+      "C_valid": "73f40216595900371e25ccd998d8d755704315af59735699f7a4f0d32953e44c",
+      "P": "46268bc1d61aec38424e31338a1487d23575ff2fe2df5cc5e07376ceb4a6399d",
+      "P_valid": "73f40216595900371e25ccd998d8d755704315af59735699f7a4f0d32953e44c",
+      "H": "825f269d37e7a193ada3eb6a0ac3d518e01597fe552c1ac5471b05c1d6ecadce"
+    },
+    "source_sha256": "dba350bb7e92e5094591947b1a1753f5c313dd7b1bcb047bbe64a1da5e4631f6"
+  },
+  {
+    "family": "F021",
+    "task": "F021_T01",
+    "target": "soil",
+    "predictors": [
+      "temp",
+      "solar",
+      "RH"
+    ],
+    "numeric_predictors": [
+      "temp",
+      "solar",
+      "RH"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 3600.0,
+    "W_E1": 4,
+    "W_E2": 1,
+    "H_START": 130,
+    "F_START": 7034,
+    "Q": 0.031249999999999944,
+    "F_hash": "8b498d2e21644c23e2c8271c189a41d1f0e99f4d7ab1988eae87a85bd99604aa",
+    "endpoint_hashes": {
+      "R": "e479551952ea8ac32a13eadd80b848d2c658e4a2b4862a8ddd36fef6e9aedfb1",
+      "R_valid": "2de34ec7edb8222299b8eb1852227fb08ed230fc4a4a1e4cf6aa0b15d154990a",
+      "C": "0d4ef2ffde73ce8ecb35dee73f7ced3d515bd70b03547a4893990a6009a431ef",
+      "C_valid": "df88e5cae295036f908eadaa2bea9c749ee6a8d3e97f3208f3561c334a05fb31",
+      "P": "631e08a47bf55261d38c9b8e68d174870e23e1b1cea01dcfe9e717a1aaa4fb32",
+      "P_valid": "df88e5cae295036f908eadaa2bea9c749ee6a8d3e97f3208f3561c334a05fb31",
+      "H": "a075bb7a8d3c0d8f478ad93e9131ddce07fea138fc70eb85a403b9b01682d82a"
+    },
+    "source_sha256": "f041ebe1a9c0f6041a069db54bf6dd4c3c3f70443ddfd71eacadc755f3189e76"
+  },
+  {
+    "family": "F023",
+    "task": "F023_T01",
+    "target": "temperature",
+    "predictors": [
+      "humidity"
+    ],
+    "numeric_predictors": [
+      "humidity"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 12.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 2605401,
+    "Q": 1.0,
+    "F_hash": "0255a35e7662b58b3e6d24ee3e73e6294ac52f46d1ed67e0ad0e70c388672dd2",
+    "endpoint_hashes": {
+      "R": "164648e52387a27256a0283df578af5931c701ef100374c58c8c2a06d7ca269a",
+      "R_valid": "c59df1e3b503251e571b22a8fa29c5375a161db8b42763e6526ffe9ca93fbacc",
+      "C": "e5f5a20dbd3fa738c69297569fbff131d04adbcf997b040cd8d1e28909cb4a11",
+      "C_valid": "6bf6ec29708d172dedd46e2d0e0273dded644cfbdc6f3aa9bb181969893bb50b",
+      "P": "dc6b0baae0b8fdfa3f064fd99082b5f36cbb8e90cabecb9ced7b351a835bd199",
+      "P_valid": "6bf6ec29708d172dedd46e2d0e0273dded644cfbdc6f3aa9bb181969893bb50b",
+      "H": "9fdd60080d25e5d3d6de7740f5186558ce7bec3226fc0ce091ff20b8143275be"
+    },
+    "source_sha256": "f23f919dd49c729e50fdfcad227e4c1177b4c75b21d96f6bd7202f09ddac80d5"
+  },
+  {
+    "family": "F024",
+    "task": "F024_T01",
+    "target": "turbimax_turbidity_fnu",
+    "predictors": [
+      "scan_temperature_degc",
+      "cs2_flow_l_s"
+    ],
+    "numeric_predictors": [
+      "scan_temperature_degc",
+      "cs2_flow_l_s"
+    ],
+    "domain": "Water",
+    "cadence_seconds": 120.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 57913,
+    "Q": 20.45625000000001,
+    "F_hash": "cba7287c7e01293a052deefaaac5e10bbc65ccc8d69b075691b13f3321040561",
+    "endpoint_hashes": {
+      "R": "3355f385c28b6cccb2fd355d06f473849c8cbc65e6412249958942db7d637d51",
+      "R_valid": "a7ab915ef2384bb0864ec8ca07105dbc7169dceb1605492c1082addec5ba9a1b",
+      "C": "f53e28e013076cde322360af3bd912a4fa2e22b091639c52d94e9554c144eee9",
+      "C_valid": "00d1899fbaf61180635a2427415937b7720d91240cbe8981bcbb02c954f8f37c",
+      "P": "2200ba894b58ee5b8375b49ad1018b6cdd4d9396d9309f450850ba663280ec84",
+      "P_valid": "00d1899fbaf61180635a2427415937b7720d91240cbe8981bcbb02c954f8f37c",
+      "H": "d65842da6702e9c59d4e0f87c42e110575da88eac1f1f39cb2e063a6686c0f69"
+    },
+    "source_sha256": "ea111787a9b508df1828a44a3d31a53d41db45be9abf997f0d16b8ffce01e7db"
+  },
+  {
+    "family": "F025",
+    "task": "F025_T02",
+    "target": "00400",
+    "predictors": [
+      "00010",
+      "00095",
+      "00300"
+    ],
+    "numeric_predictors": [
+      "00010",
+      "00095",
+      "00300"
+    ],
+    "domain": "Water",
+    "cadence_seconds": 900.0,
+    "W_E1": 4,
+    "W_E2": 3,
+    "H_START": 128,
+    "F_START": 28011,
+    "Q": 0.09999999999999964,
+    "F_hash": "7245c4596f3a7d19c7f6f5df684c050d7ba98876c0839a2e646a0330c2cffae3",
+    "endpoint_hashes": {
+      "R": "672bbe0f4f2395dbec24fc22fe3276946e6c92f4d031450ed6674536b720e22f",
+      "R_valid": "3f36e5cb00348f9157e62930a5305e2a8ecf2de00f5be1fd7d444cfd2f7bf487",
+      "C": "16cdd1f93007c42848b3fcd9db2a85564a296dbe34a860d6165e0b1d77604c16",
+      "C_valid": "658b9bce3580ea1ccc60fe344b68ef5967c7e5b98c66be4ec755a5f147537395",
+      "P": "6686513de89bb7cac46fed36509f5e0da2f06b3823fc3499a469d4c0e30ac25c",
+      "P_valid": "658b9bce3580ea1ccc60fe344b68ef5967c7e5b98c66be4ec755a5f147537395",
+      "H": "e259cec08725ef47d20a9cd61f2b390a33af5957f6c73ad2f5775605579487fd"
+    },
+    "source_sha256": "65460374a24bc57e0bad72ebd052b30db31bd3438adcfb26ad1071cc8aeeb637"
+  },
+  {
+    "family": "F031",
+    "task": "F031_T01",
+    "target": "Power (kW)",
+    "predictors": [
+      "Wind speed (m/s)"
+    ],
+    "numeric_predictors": [
+      "Wind speed (m/s)"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 3081,
+    "F_START": 42549,
+    "Q": 54.675018310546875,
+    "F_hash": "77c2ca1d83b9e7aa520974c518b397df2ed4cae4fa8da85f367bfe72a6744a61",
+    "endpoint_hashes": {
+      "R": "9fdf15d61a4304ab944d4f912fa2e342cbf0fb1a2b661364586e961e0a7dad0d",
+      "R_valid": "4827618a4def4c383d5d9590dc88856cda927d77068f0e3bf9fc015e3653a130",
+      "C": "df8a5d41b31eaebb680d9a190e7d6df5d91f7108fc4f525ec7ef838a76f1bdae",
+      "C_valid": "bedb14d3f0fe9eb924e8e5601b0c6af943edd76b1bc784f8afc48184eaabe4bb",
+      "P": "26e190fd5e14c918cc7c279e8273495697955194ac688fbfe2b5e5d067d4aafb",
+      "P_valid": "bedb14d3f0fe9eb924e8e5601b0c6af943edd76b1bc784f8afc48184eaabe4bb",
+      "H": "e2835d7db77c32704cafbb8a6f69f78071528ab5eb083e227fb99c50d47d9b3f"
+    },
+    "source_sha256": "92ea842556ca0fcd464256c4e2b514e0aedc353b0caed52887d11a29eb387664"
+  },
+  {
+    "family": "F037",
+    "task": "F037_T01",
+    "target": "KUM_META.t",
+    "predictors": [
+      "KUM_META.rh",
+      "KUM_META.p",
+      "KUM_META.ws"
+    ],
+    "numeric_predictors": [
+      "KUM_META.rh",
+      "KUM_META.p",
+      "KUM_META.ws"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 60.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 35737,
+    "Q": 0.2999999999999998,
+    "F_hash": "6317a18af2087184b062c828c45dbd4fceed4412fbf19917549409b6d4ebcd18",
+    "endpoint_hashes": {
+      "R": "766b9ab706031633dfe9733e9540d00eaffb8da6fa81ab8575b70defc615ece7",
+      "R_valid": "e2a7166da70fa545b0bf0f01815e33840bce21b122a8fa5a30d0fd34d812ae36",
+      "C": "d4db2f2784259795c531b59f9b044da06aa69334482795b51d4a3b5b447ff054",
+      "C_valid": "68a8c6ed8eb28c8b0664d1a859dbf8175a446e781b44dfa713b7f9fd3b452155",
+      "P": "b2719cc3d3eed3bbf591efe94f3399b93e37a0bb05c09bcaee11ce55a2279e53",
+      "P_valid": "68a8c6ed8eb28c8b0664d1a859dbf8175a446e781b44dfa713b7f9fd3b452155",
+      "H": "3432592659afe4a1f2a7c303f5da7db28220ae8565119f469c6c1a10a891dd79"
+    },
+    "source_sha256": "f378fabd012044ca93fe8e4627cbca36005121f6ff5ce9f7c35350b08324c236"
+  },
+  {
+    "family": "F040",
+    "task": "F040_T01",
+    "target": "tdt1_vwc",
+    "predictors": [
+      "ta",
+      "pa",
+      "swin",
+      "rh"
+    ],
+    "numeric_predictors": [
+      "ta",
+      "pa",
+      "swin",
+      "rh"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 1800.0,
+    "W_E1": 4,
+    "W_E2": 2,
+    "H_START": 128,
+    "F_START": 14041,
+    "Q": 0.8449999999999989,
+    "F_hash": "996e88aea981b8f984b0e188c4fcd346f3e9784271b86ce6c407f7b36bebba91",
+    "endpoint_hashes": {
+      "R": "d5da72c9120e57de549debf76e8fecd7f24a646c5f29f4ac52f55a2b1a894e58",
+      "R_valid": "f19b04ca42a65665bd3ab64bb0b55c076783ba21111bed0e23966824e7006a94",
+      "C": "04e38e0e37974c72816e2f9ac239004d0243e9d442ee9e3c3f9464e268d7564b",
+      "C_valid": "1708c6c815a5f0e848c53d435b500adb8da883d60929b83c1a9f7d33466844eb",
+      "P": "9e5848ca2b2e14013fc9b396a995304643f9e16ed4c21b32ece86c994b02f46d",
+      "P_valid": "1708c6c815a5f0e848c53d435b500adb8da883d60929b83c1a9f7d33466844eb",
+      "H": "961ee9e2e1300b6821504ff7eea39f006f2d4fc4c827f4fef51465530058a5a5"
+    },
+    "source_sha256": "15f156e2ac35fd1d227d11e2b70a25183420fe7ad2928cbb72f8af01866a7f8e"
+  },
+  {
+    "family": "F049",
+    "task": "F049_T01",
+    "target": "Field_pH",
+    "predictors": [
+      "Water_Temperature (oC)",
+      "Conductivity_(µS/cm)"
+    ],
+    "numeric_predictors": [
+      "Water_Temperature (oC)",
+      "Conductivity_(µS/cm)"
+    ],
+    "domain": "Water",
+    "cadence_seconds": 604800.0,
+    "W_E1": 4,
+    "W_E2": 1,
+    "H_START": 131,
+    "F_START": 451,
+    "Q": 0.28249999999999886,
+    "F_hash": "9a4e7176e156fb1967a7cb80d53dfef074398af3b5313daee7dff91414686474",
+    "endpoint_hashes": {
+      "R": "6b3bf2dfefaae0c8be2a67f50b1aa5be0c30180952d1a8f6c8cbf79f666c4704",
+      "R_valid": "324afa39b0f01e029daf1b25e97e6ef601c5b943da4019827fe500bba0d2d813",
+      "C": "458801098a26ff95121752517636bc0b5bcce009852c1a35ffe151a5b7d302a1",
+      "C_valid": "4d6b44b65a7ebb944493dc11dd901530c1769989d0ef5ff6a18f24ec085a5021",
+      "P": "fc5fb093f18e08488c3e799624a5088f52d8c10ee6c5596c23cb13f6aea25910",
+      "P_valid": "4d6b44b65a7ebb944493dc11dd901530c1769989d0ef5ff6a18f24ec085a5021",
+      "H": "534f1a478cfecee3066ec3718da85d3242f13e5f48b91ca017ccbfe91e613f05"
+    },
+    "source_sha256": "2b227420ed78057237d2cde69fef6e6dcdd74af6d23ca4c4d3a49d8368f7aec2"
+  },
+  {
+    "family": "F058",
+    "task": "F058_T01",
+    "target": "water_SOIL",
+    "predictors": [
+      "temp_SOIL",
+      "conduct_SOIL"
+    ],
+    "numeric_predictors": [
+      "temp_SOIL",
+      "conduct_SOIL"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 1200.0,
+    "W_E1": 4,
+    "W_E2": 2,
+    "H_START": 128,
+    "F_START": 30301,
+    "Q": 0.9049999999999976,
+    "F_hash": "7a69d72c52b7afc3a966c3c7d59b880e78b50b6450ee546a290215c963bb0d5d",
+    "endpoint_hashes": {
+      "R": "8ff90bfe353ed22181e0609a476f9f74b92b85daa6a309923122559f09b68fa9",
+      "R_valid": "b611a896baaf3b6f6c215d7896d7505b5ae3cec4fbd76c0bf889e5cc6e3de37c",
+      "C": "04fced412d684f9bd0b2c6ec5b94c7a10882e510d50f94537e00148972b30273",
+      "C_valid": "32a71bdcefb2984aa2154f202e846663c9be1cbfc897bae9da99bf66784b791c",
+      "P": "e321c8aa5bdd9343ad14600a8b21c7d4b136e4e95255ae45e1eb4dcef81f0bc8",
+      "P_valid": "32a71bdcefb2984aa2154f202e846663c9be1cbfc897bae9da99bf66784b791c",
+      "H": "c8949cbec1a0609ab3056950d6f7bbd7bbae81df94c4b80a163e358efb753687"
+    },
+    "source_sha256": "2ef509b75a043097f14e4a1248f2df523e6ea35ddb9572dbb22bd577a3407cc9"
+  },
+  {
+    "family": "F059",
+    "task": "F059_T01",
+    "target": "土壤温度",
+    "predictors": [
+      "空气温度",
+      "相对湿度"
+    ],
+    "numeric_predictors": [
+      "空气温度",
+      "相对湿度"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 1800.0,
+    "W_E1": 4,
+    "W_E2": 2,
+    "H_START": 128,
+    "F_START": 2366,
+    "Q": 2.0,
+    "F_hash": "9ffc670113383d7a7e88b63ff6ca8593774d763e6b10242508cd15f81919b2f7",
+    "endpoint_hashes": {
+      "R": "12481a95d3eff75ced892b2a5ec164e50b6fa6f4bc7e46e5288edaab5326de89",
+      "R_valid": "29705851a836843f9bac85bf2abf2f1d815cadf48c7167722fdfc66202e132c0",
+      "C": "4e0c28f008d52d4ce518e553b293506f38c1f5481b93c1288207dd5b1fa65179",
+      "C_valid": "32c473c08af6bb31b7f5c8f828458556fe1053cf165a59b79d820ed08b1a709a",
+      "P": "ec8f236b3d3ab54337869b7edd0c02a80ebb91976dcdd9d5f722a1485d846fb4",
+      "P_valid": "32c473c08af6bb31b7f5c8f828458556fe1053cf165a59b79d820ed08b1a709a",
+      "H": "52a60d915584f1ebae033648759c7976f5c941bfa47961e38d9b933b2b86b3ab"
+    },
+    "source_sha256": "af1e2da5e52a53f6c5842cb771f2f1ca65a19f79de479c7a4b1b59a50b012fdd"
+  },
+  {
+    "family": "N001",
+    "task": "N001_T01",
+    "target": "temperature",
+    "predictors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "numeric_predictors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "domain": "Built environment / energy",
+    "cadence_seconds": 20.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 129,
+    "F_START": 332948,
+    "Q": 0.4400000000000013,
+    "F_hash": "f74ca0563ae6303c21f03fef52e01766d8e25c689b6cf57b7db6386c4b16ff70",
+    "endpoint_hashes": {
+      "R": "1e7099e2c6294e067f59e7755b048a5de2cd87b804091cb2b413b9cd76441106",
+      "R_valid": "8bf37b482363739e9be040f21ec405be0bddb5fb586bafe33f316ade3d32ef06",
+      "C": "fe4c5fed18400e64d83075e7708d3159edaebfb4106ddb9196daa886309d6b52",
+      "C_valid": "e344fa36e5a4cc323a9f1ec7059f0515c4dae9e1852b3834959a27f0bdd8aa8e",
+      "P": "4df09ac855f0c4105db74c2d994c4acab0880d639ea51c5b523c1c1fca18204d",
+      "P_valid": "e344fa36e5a4cc323a9f1ec7059f0515c4dae9e1852b3834959a27f0bdd8aa8e",
+      "H": "2eddfe863590e7bd7ec08d15977d69c5f84aceab95ea1677179888faec19250c"
+    },
+    "source_sha256": "615c22d87f14b3d405662b7dd6066c19af5145e163abdaebdf6b6fabace7c4d8"
+  },
+  {
+    "family": "N003",
+    "task": "N003_T01",
+    "target": "T_out_SF_East (TT140.8)",
+    "predictors": [
+      "T_in_SF (TT140.6)",
+      "Solar_Flow_rate (FT110.1)",
+      "Solar_GTI_irradiation_1 (SS175.2)",
+      "T_outdoor_2 (TT140.5)"
+    ],
+    "numeric_predictors": [
+      "T_in_SF (TT140.6)",
+      "Solar_Flow_rate (FT110.1)",
+      "Solar_GTI_irradiation_1 (SS175.2)",
+      "T_outdoor_2 (TT140.5)"
+    ],
+    "domain": "Industrial / process",
+    "cadence_seconds": 60.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 421657,
+    "Q": 0.08000000000000007,
+    "F_hash": "581563a2ac97821ffec298b9eea0df360b146afe2a1395891dc1c507f119d22f",
+    "endpoint_hashes": {
+      "R": "6292d5568c3d8d2074d6256f15047c7194a0baba8a9751249197f94e3249c4bb",
+      "R_valid": "89ea965e72af6eb46ff41c51a982f2fbc6f2fac6b679d9c8976332932c6c0b00",
+      "C": "bd67728ab67e1f26039ad8555c86f3ae47bdec9bc13ff4d0a3118516a0fc54bc",
+      "C_valid": "ab783ca4e2a017956c62c66599a1445a9dd165a8780c12776b9e711a4035e3f0",
+      "P": "acf352dc10a0f59415c931164b36053ab620d4dff037108f44f9d29329298550",
+      "P_valid": "ab783ca4e2a017956c62c66599a1445a9dd165a8780c12776b9e711a4035e3f0",
+      "H": "2e1ad401577b2d8aee2203515b761a836198b592c63f0863ec20f87196866fd5"
+    },
+    "source_sha256": "24a92457d35f35f0853880ebfbba644a07346f979aa48f5e120c3cb2782fa3e7"
+  },
+  {
+    "family": "N004",
+    "task": "N004_T01",
+    "target": "soil-moisture-10cm",
+    "predictors": [
+      "air-temperature",
+      "relative-humidity",
+      "rainfall"
+    ],
+    "numeric_predictors": [
+      "air-temperature",
+      "relative-humidity",
+      "rainfall"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 832,
+    "F_START": 479752,
+    "Q": 4.350000000000001,
+    "F_hash": "92334fbf129b9ca3dd29ad2f0db580283b8d42e7724f3cafd6483e665fb4bc88",
+    "endpoint_hashes": {
+      "R": "ef1ca226e8f04a473d8f5a68ec7746cc126299cf309e77ccfa028111f0208251",
+      "R_valid": "0f906003c1f92b660ccb68026fd34f02b6b33a0cef23ca902385b4aca79e186f",
+      "C": "a46c2e5851d2516548150bdc50e01a0efa49221338f79ea320d4c7a77194cae7",
+      "C_valid": "cc2d195f47d19a49d05a18a6ab53454847c56a1b6cbf9bf352cd1e8b673de6a7",
+      "P": "4589f4dc10c3f0563469c14f39707e8c669ae0cd201a9dd27b8fda6c08bd9a8a",
+      "P_valid": "cc2d195f47d19a49d05a18a6ab53454847c56a1b6cbf9bf352cd1e8b673de6a7",
+      "H": "ddb11cab42c73a0ac4d859627d255ebc9ccce21367248cf257f5a662e016168f"
+    },
+    "source_sha256": "7e36d2f3fa2f1f49633079345d436f8e04b75c024a34da12340d53762fb91382"
+  },
+  {
+    "family": "N005",
+    "task": "N005_T01",
+    "target": "T_30cm",
+    "predictors": [
+      "T_60cm",
+      "T_90cm"
+    ],
+    "numeric_predictors": [
+      "T_60cm",
+      "T_90cm"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 3600.0,
+    "W_E1": 4,
+    "W_E2": 1,
+    "H_START": 18433,
+    "F_START": 67929,
+    "Q": 1.2249999999999996,
+    "F_hash": "f6bdd325c2388a617b4827d9538617c610907a175e960a971ed583bce8687b5f",
+    "endpoint_hashes": {
+      "R": "a1ae755b8f21c1e921b1585f5fefbae70cca501af5e77a9fe906ac8ae5ebc912",
+      "R_valid": "57d232fba877c1ee09a60c6e7f63ac234baa9efd53a392b26d950460df90fdfc",
+      "C": "86a575cd6e68228f11ea8bf444625148fc264e32c2547faf81b496daaa367e60",
+      "C_valid": "a7b4916006d0f1bdea9d61c0cf5cb12d85eda51028fa7ff92dec4618247a1a8a",
+      "P": "068947267937ada3f0066b96e700b852436b99c6a81236b8c079eca8a99da2ed",
+      "P_valid": "a7b4916006d0f1bdea9d61c0cf5cb12d85eda51028fa7ff92dec4618247a1a8a",
+      "H": "d7fd024d0e7b947684b6452b48ebd6e2e0ac91a3dcb41e13bd1e69ed3f833d9a"
+    },
+    "source_sha256": "7bfdcef8da0ba718f0a93e62c3a05ceea96856691910d7677eafffc81999db94"
+  },
+  {
+    "family": "N006",
+    "task": "N006_T01",
+    "target": "s_m_5",
+    "predictors": [
+      "s_m_20",
+      "s_m_50"
+    ],
+    "numeric_predictors": [
+      "s_m_20",
+      "s_m_50"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 3600.0,
+    "W_E1": 4,
+    "W_E2": 1,
+    "H_START": 1392,
+    "F_START": 28329,
+    "Q": 0.0030000000000000027,
+    "F_hash": "eb782d522440814fa55753fcd399aa5b12b680d2617de53ec07540007276ac0d",
+    "endpoint_hashes": {
+      "R": "9e18b10301449ef784c477e72d8c6e8697bf413a081b97e0b40d9ac6cedce5d5",
+      "R_valid": "54ca5e9893513878bdd4e0f1371864f1cc79468c73573f4a153525761a273118",
+      "C": "33c66aec740a7a9b4f546b690b75d27de8c8e165735efffecac39af0d943bbd7",
+      "C_valid": "9dbf265e8bcd383529f369d3c2b09a0e1272d92a3236d9a251232dfc5713c5dd",
+      "P": "733915cb457a84bb6c5911a0800b0d8575a7f3d7fda3b3830d15f592db18f88c",
+      "P_valid": "9dbf265e8bcd383529f369d3c2b09a0e1272d92a3236d9a251232dfc5713c5dd",
+      "H": "d9be0ced3c3d67f974779ff89cddad8bdfc7931ec5a7bbca2c0e109c1702eabf"
+    },
+    "source_sha256": "122743c8b07dc1bde73a1d40fafcd43c69dd07b5f9f7ad05bfd4e2cd26e9f17f"
+  },
+  {
+    "family": "N007",
+    "task": "N007_T01",
+    "target": "DO [ml/l]",
+    "predictors": [
+      "Temp [°C]",
+      "Cond [mS/cm]"
+    ],
+    "numeric_predictors": [
+      "Temp [°C]",
+      "Cond [mS/cm]"
+    ],
+    "domain": "Water",
+    "cadence_seconds": 600.0,
+    "W_E1": 4,
+    "W_E2": 4,
+    "H_START": 128,
+    "F_START": 199339,
+    "Q": 0.14674999999999994,
+    "F_hash": "32a868385c2bc0c31fe148c023aef46a5424b5e98f946ea4ef76fe4a3162d614",
+    "endpoint_hashes": {
+      "R": "eea3f993d53be06637f8a7817b3d72662187385c877e2f10f0cc11ac20753346",
+      "R_valid": "987904c8514b44b65dcaca876be4132ce328d13cffe31b04011bc578120540f3",
+      "C": "d13d9149d1a12f6a877ec66e8d1f4a7a0cc1c63730e90e44e41c2f234d7e3e0e",
+      "C_valid": "da9471fa595df39c1c0a69b4a9a7a53df8b50445f4c2b9b0d09d9345e5402e40",
+      "P": "3c4eb68ba32de93ad3e7e34c05740469c3b5c1655bb1799cb26350e1b41cd2f7",
+      "P_valid": "da9471fa595df39c1c0a69b4a9a7a53df8b50445f4c2b9b0d09d9345e5402e40",
+      "H": "a62e8a3bef1a55ac04a075f8d2f2484372af80b9ca1ae9bcbc1e37a852e6e2ef"
+    },
+    "source_sha256": "7b14e26ae154017bee6720279614019637912db5a2c26e23e3fcdee0cc8fa626"
+  },
+  {
+    "family": "N008",
+    "task": "N008_T01",
+    "target": "B1_T_raw",
+    "predictors": [
+      "B3_T_raw",
+      "P2_T_raw"
+    ],
+    "numeric_predictors": [
+      "B3_T_raw",
+      "P2_T_raw"
+    ],
+    "domain": "Environment / agriculture",
+    "cadence_seconds": 900.0,
+    "W_E1": 4,
+    "W_E2": 3,
+    "H_START": 128,
+    "F_START": 168294,
+    "Q": 2.97175,
+    "F_hash": "e8976bdaff7951d164d018bf5c299e93adf482271163b9d85ae28362b1d2ee57",
+    "endpoint_hashes": {
+      "R": "b325b1e59f77961be0e14f44209a00374c56023a996aeb687921daf7965b3df3",
+      "R_valid": "df852dc71c4a22dba6114888106981cfd6e01d8043e3a0b2b76d9501e80c1ca9",
+      "C": "db494f6e4db30f801cbd459b197caef7020fc7d5a6f6ddbc75b9dc0d6acbd16f",
+      "C_valid": "e2042952c881725cd179c3727a13ce4d7bcf7587f7d431746db618ee64a574df",
+      "P": "30f138e8ce01b05d74fa2d2b004241946f23f37161cde68ec62829ffffb96426",
+      "P_valid": "e2042952c881725cd179c3727a13ce4d7bcf7587f7d431746db618ee64a574df",
+      "H": "6ca2a42d2b1133d20a57e4905d48a2bc1dc372f0dadf24a98f690a6b64bc0cdf"
+    },
+    "source_sha256": "c46aba602d8d108d3b79bab4d7c535833839d59488c906f7fbcfd7a9964ef445"
+  }
+]

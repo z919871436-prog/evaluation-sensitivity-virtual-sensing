@@ -1,3 +1,5 @@
+> Historical v1.0.0 scope. See the [current guide](../README.md) for the extension and its separate checks.
+
 # Reproduction status
 
 Static syntax and source-input checks pass. All 37 Python files retain their approved source bytes. The existing generated-array example passes all seven tests in the recorded Python 3.10 environment (about 16 seconds wall-clock including interpreter startup in this check). It includes a tiny Ridge fit on generated arrays. This is not scientific validation of the paper.

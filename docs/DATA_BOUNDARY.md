@@ -1,3 +1,5 @@
+> Historical v1.0.0 scope. See the [current guide](../README.md) for the extension and its separate checks.
+
 # Input boundary
 
 No private or third-party raw measurements are included. The main registry records 24 E and 23 M families, source URL, target, predictors, cadence, expected selected source hash and task-view hash. Retrieve exact inputs from the original provider, then use the acquisition adapters. Preserve UTF-8 headers and USGS `00400` as text.

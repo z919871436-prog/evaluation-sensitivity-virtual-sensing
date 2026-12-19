@@ -13,3 +13,12 @@ __pycache__/
 /raw_data/
 /work/
 *.log
+
+/extension/rebuilt/
+/extension/artwork/
+/quick/
+/demo/
+/training/
+/analysis/
+/staging/
+/private/

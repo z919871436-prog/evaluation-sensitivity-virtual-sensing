@@ -1,6 +1,6 @@
 {
   "cff-version": "1.2.0",
-  "message": "Please cite the associated paper and this software.",
+  "message": "Please cite this software version when using the code or derived material.",
   "type": "software",
   "title": "Testing evaluation sensitivity for future model choice in virtual sensing",
   "authors": [
@@ -11,27 +11,7 @@
     }
   ],
   "license": "BSD-3-Clause",
-  "preferred-citation": {
-    "type": "unpublished",
-    "title": "Testing evaluation sensitivity for future model choice in virtual sensing",
-    "authors": [
-      {
-        "family-names": "Zhao",
-        "given-names": "Gezhi"
-      },
-      {
-        "family-names": "Tan",
-        "given-names": "Yi-Fei"
-      },
-      {
-        "family-names": "Abdul Karim",
-        "given-names": "Hezerul Bin"
-      },
-      {
-        "family-names": "Chia",
-        "given-names": "Ching King"
-      }
-    ],
-    "year": 2026
-  }
+  "version": "v1.1.0",
+  "repository-code": "https://github.com/z919871436-prog/evaluation-sensitivity-virtual-sensing",
+  "abstract": "Evaluation sensitivity, held-out prediction, ordering, default regret and fixed five-class selection for virtual sensing. Includes nested tuning with early stopping, a cadence-capped short-window control, view ablation, post-score diagnostics and reconstruction of figures and statistics from derived inputs. Training was tested on synthetic data. Full independent retraining on 24 families has not been demonstrated. Raw measurements are excluded."
 }
