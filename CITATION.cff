@@ -7,7 +7,26 @@
     {
       "family-names": "Zhao",
       "given-names": "Gezhi",
-      "orcid": "https://orcid.org/0009-0000-2306-9914"
+      "orcid": "https://orcid.org/0009-0000-2306-9914",
+      "affiliation": "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+    },
+    {
+      "family-names": "Tan",
+      "given-names": "Yi-Fei",
+      "orcid": "https://orcid.org/0000-0002-9030-1434",
+      "affiliation": "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+    },
+    {
+      "family-names": "Abdul Karim",
+      "given-names": "Hezerul Bin",
+      "orcid": "https://orcid.org/0000-0002-7613-4596",
+      "affiliation": "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+    },
+    {
+      "family-names": "Chia",
+      "given-names": "Ching King",
+      "orcid": "https://orcid.org/0009-0007-4477-5288",
+      "affiliation": "IT Unit, Telekom Malaysia Innovation Center, Cyberjaya, Malaysia"
     }
   ],
   "license": "BSD-3-Clause",

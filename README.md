@@ -1,6 +1,8 @@
 # Testing evaluation sensitivity for future model choice in virtual sensing
 
-**Software v1.1.0 · Gezhi Zhao · BSD-3-Clause**
+**Software v1.1.0 · BSD-3-Clause**
+
+Gezhi Zhao, Yi-Fei Tan, Hezerul Bin Abdul Karim and Ching King Chia
 
 This repository contains the original three-class comparisons, held-out prediction, ordering and default regret, fixed five-class selection, and three exploratory extensions. Start with the saved results to inspect the paper. Use the synthetic series to exercise training. Neither demonstration establishes independent validation on new future blocks.
 
@@ -79,7 +81,9 @@ The historical task views were checked locally for identity, eligibility, endpoi
 
 ## Citation and licence
 
-Zhao, G. *Testing evaluation sensitivity for future model choice in virtual sensing*. Software v1.1.0. [GitHub repository](https://github.com/z919871436-prog/evaluation-sensitivity-virtual-sensing). See [CITATION.cff](CITATION.cff) for machine-readable attribution. Use the version-specific archival DOI once verified. The earlier [v1.0.0 archive](https://doi.org/10.5281/zenodo.23502697) covers the original analyses only.
+Zhao, G., Tan, Y.-F., Abdul Karim, H. B., & Chia, C. K. (2026). *Testing evaluation sensitivity for future model choice in virtual sensing* (v1.1.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25431937](https://doi.org/10.5281/zenodo.25431937)
 
-The [BSD-3-Clause licence](LICENSE) covers the software. It grants no rights to third-party databases, fonts or dependencies. See [dependency attribution](environment/third_party_software_manifest.csv). Provider terms continue to apply. The derived study summaries are supplied for reproducibility. No individual-level data licence is implied.
+See [CITATION.cff](CITATION.cff) for author affiliations and ORCID iDs. The earlier [v1.0.0 archive](https://doi.org/10.5281/zenodo.23502697) covers the original analyses only.
+
+Copyright (c) 2026 Gezhi Zhao. The [BSD-3-Clause licence](LICENSE) covers the software. It grants no rights to third-party databases, fonts or dependencies. See [dependency attribution](environment/third_party_software_manifest.csv). Provider terms continue to apply. The derived study summaries are supplied for reproducibility. No individual-level data licence is implied.
 
